@@ -1,0 +1,461 @@
+Harvard University
+Yale University
+Princeton University
+Columbia University
+University of Pennsylvania
+Cornell University
+Dartmouth College
+Brown University
+Massachusetts Institute of Technology (MIT)
+Stanford University
+California Institute of Technology (Caltech)
+Carnegie Mellon University
+Georgia Institute of Technology
+Rensselaer Polytechnic Institute (RPI)
+Worcester Polytechnic Institute (WPI)
+Stevens Institute of Technology
+Illinois Institute of Technology
+Rose-Hulman Institute of Technology
+Colorado School of Mines
+Michigan Technological University
+Missouri University of Science & Technology
+New Mexico Institute of Mining & Technology
+University of California, Berkeley
+University of California, Los Angeles (UCLA)
+University of Michigan
+University of Virginia
+University of North Carolina at Chapel Hill
+Harvard University
+Yale University
+Princeton University
+Columbia University
+University of Pennsylvania
+Cornell University
+Dartmouth College
+Brown University
+Massachusetts Institute of Technology (MIT)
+Stanford University
+California Institute of Technology (Caltech)
+Carnegie Mellon University
+Georgia Institute of Technology
+Rensselaer Polytechnic Institute (RPI)
+Worcester Polytechnic Institute (WPI)
+Stevens Institute of Technology
+Illinois Institute of Technology
+Rose-Hulman Institute of Technology
+Colorado School of Mines
+Michigan Technological University
+Missouri University of Science & Technology
+New Mexico Institute of Mining & Technology
+University of California, Berkeley
+University of California, Los Angeles (UCLA)
+University of Michigan
+University of Virginia
+University of North Carolina at Chapel Hill
+Harvard University
+Yale University
+Princeton University
+Columbia University
+University of Pennsylvania
+Cornell University
+Dartmouth College
+Brown University
+Massachusetts Institute of Technology (MIT)
+Stanford University
+California Institute of Technology (Caltech)
+Carnegie Mellon University
+Georgia Institute of Technology
+Rensselaer Polytechnic Institute (RPI)
+Worcester Polytechnic Institute (WPI)
+Stevens Institute of Technology
+Illinois Institute of Technology
+Rose-Hulman Institute of Technology
+Colorado School of Mines
+Michigan Technological University
+Missouri University of Science & Technology
+New Mexico Institute of Mining & Technology
+University of California, Berkeley
+University of California, Los Angeles (UCLA)
+University of Michigan
+University of Virginia
+University of North Carolina at Chapel Hill
+United States Military Academy (West Point)
+United States Naval Academy (Annapolis)
+United States Air Force Academy (USAFA)
+United States Coast Guard Academy
+United States Merchant Marine Academy (USMMA)
+Virginia Military Institute (VMI)
+Norwich University
+Citadel Military College
+Yeshiva University
+Rockefeller University
+Clark University
+Brandeis University
+Babson College
+Bentley University
+Olin College of Engineering
+Barnard College (Columbia)
+Wesleyan University
+Reed College
+Skidmore College
+Union College
+Hobart and William Smith Colleges
+St. Lawrence University
+Bates College
+Colorado College
+Davidson College
+DePauw University
+Furman University
+Rhodes College
+Sewanee University of the South
+Washington and Lee University
+University of California, Merced
+California State University, Long Beach
+San Diego State University (SDSU)
+San Jose State University (SJSU)
+Cal Poly San Luis Obispo
+Cal Poly Pomona
+University of Cincinnati
+University of Toledo
+Wright State University
+University of Dayton
+University of Massachusetts Boston
+University of Massachusetts Lowell
+University of Massachusetts Dartmouth
+University of Wisconsin-Green Bay
+University of Wisconsin-Eau Claire
+University of Wisconsin-La Crosse
+University of Wisconsin-Oshkosh
+Marquette University
+University of Georgia
+Georgia Gwinnett College
+Kennesaw State University
+University of Louisiana at Lafayette
+Louisiana Tech University
+Grambling State University
+University of Memphis
+Middle Tennessee State University (MTSU)
+Tennessee Tech University
+East Tennessee State University (ETSU)
+University of South Alabama
+Jacksonville State University
+Troy University
+University of South Mississippi
+Alcorn State University
+University of Central Arkansas
+Arkansas Tech University
+University of Northern Iowa (UNI)
+South Dakota State University (SDSU)
+North Dakota State University (NDSU)
+University of South Dakota (USD)
+New Mexico Highlands University
+Western New Mexico University
+University of Alaska Anchorage
+University of Alaska Southeast
+Hawaii Pacific University
+University of Hawaii at Hilo
+CUNY City College of New York (CCNY)
+Hunter College (CUNY)
+Brooklyn College (CUNY)
+Queens College (CUNY)
+The Graduate Center (CUNY)
+Liberty University
+Regent University
+Oral Roberts University (ORU)
+Abilene Christian University (ACU)
+Pepperdine University (Malibu)
+Azusa Pacific University (APU)
+Biola University
+Wheaton College (Illinois)
+Calvin University
+Gordon College
+Oklahoma State University
+University of Oklahoma
+University of New Mexico (UNM)
+Montana State University-Billings
+Weber State University
+Utah Valley University (UVU)
+Southern Utah University (SUU)
+University of Wyoming (UW)
+Eastern Washington University (EWU)
+Western Washington University (WWU)
+Washington State University (WSU)
+Portland State University (PSU)
+Southern Oregon University
+Western Oregon University
+University of Dundee
+University of Strathclyde
+University of Surrey
+Brunel University London
+City, University of London
+Goldsmiths, University of London
+Royal Holloway, University of London
+University of Kent
+University of Essex
+University of East Anglia (UEA)
+University of Leicester
+Aston University
+University of Plymouth
+Swansea University
+Cardiff University
+Queen's University Belfast
+University of Ulster
+Northumbria University
+Coventry University
+Bournemouth University
+Nazarbayev University (NU)
+Al-Farabi Kazakh National University (KazNU)
+Azerbaijan State Oil and Industry University (ASOIU)
+Tbilisi State University (TSU)
+Yerevan State University (YSU)
+Malmö University
+Örebro University
+University of Southern Denmark (SDU)
+University of Eastern Finland (UEF)
+University of Jyväskylä
+University of Stavanger (UiS)
+University of Agder (UiA)
+Reykjavík University (RU)
+University of Bielefeld
+University of Göttingen (Georg-August)
+TU Berlin (Technical University of Berlin)
+University of Kiel (CAU)
+Twente University (UT)
+EMLYON Business School
+University of Liège (ULiège)
+University of the Basque Country (UPV/EHU)
+University of Genoa (UniGE)
+University of Trento (UniTN)
+University of Aveiro (UA)
+Gdańsk University of Technology (PG)
+Palacký University Olomouc (UPOL)
+Pázmány Péter Catholic University (PPKE)
+Technical University of Cluj-Napoca (UTCN)
+Sofia University (SU St. Kliment Ohridski)
+University of Ljubljana (UL)
+Riga Technical University (RTU)
+Kaunas University of Technology (KTU)
+University of Neuchâtel (UNINE)
+Swiss Federal Institute of Technology Lausanne (EPFL)
+University of Tirana
+Polytechnic University of Tirana
+University of Shkodra "Luigj Gurakuqi"
+University of Andorra (UdA)
+University of Vienna (Universität Wien)
+Vienna University of Technology (TU Wien)
+Medical University of Vienna (MedUni Wien)
+Graz University of Technology (TU Graz)
+University of Innsbruck
+WU Vienna (University of Economics & Business)
+Johannes Kepler University Linz (JKU)
+Belarusian State University (BSU)
+Belarusian State Technical University (BNTU)
+KU Leuven
+Ghent University (UGent)
+Université Libre de Bruxelles (ULB)
+Université Catholique de Louvain (UCLouvain)
+Vrije Universiteit Brussel (VUB)
+University of Antwerp (UAntwerpen)
+University of Sarajevo
+University of Banja Luka
+Sofia University (SU St. Kliment Ohridski)
+Technical University of Sofia (TU-Sofia)
+Plovdiv University "Paisii Hilendarski"
+University of Zagreb
+University of Split
+University of Cyprus (UCY)
+Cyprus University of Technology (CUT)
+Charles University (UK)
+Czech Technical University in Prague (CVUT)
+Masaryk University (MUNI)
+Brno University of Technology (VUT)
+University of Copenhagen (UCPH)
+Technical University of Denmark (DTU)
+Aarhus University (AU)
+Copenhagen Business School (CBS)
+University of Tartu (UT)
+Tallinn University of Technology (TalTech)
+University of Helsinki
+Aalto University
+Tampere University
+University of Turku (UTU)
+University of Oulu
+LUT University (Lappeenranta)
+École Polytechnique (X)
+Sciences Po Paris
+HEC Paris
+Sorbonne University
+Paris-Saclay University
+INSEAD
+École Normale Supérieure (ENS Paris)
+CentraleSupélec
+ESSEC Business School
+Université Paris Cité
+Ludwig Maximilian University Munich (LMU)
+Technical University of Munich (TUM)
+Heidelberg University
+Humboldt University of Berlin (HU Berlin)
+Free University of Berlin (FU Berlin)
+RWTH Aachen University
+Karlsruhe Institute of Technology (KIT)
+Technical University of Dresden (TU Dresden)
+University of Hamburg
+Goethe University Frankfurt
+University of Mannheim
+University of Cologne (Uni Köln)
+University of Freiburg
+National & Kapodistrian University of Athens (NKUA)
+Aristotle University of Thessaloniki (AUTH)
+Athens University of Economics and Business (AUEB)
+National Technical University of Athens (NTUA)
+Eötvös Loránd University (ELTE)
+Budapest University of Technology & Economics (BME)
+Semmelweis University
+Corvinus University of Budapest
+University of Vlora "Ismail Qemali"
+Fan S. Noli University Korça
+WU Vienna (Vienna University of Economics & Business)
+University of Graz (Karl-Franzens-Universität)
+Vienna University of Natural Resources & Life Sciences (BOKU)
+Belarusian State University of Informatics & Radioelectronics (BSUIR)
+Grodno State University (GrSU)
+Hasselt University (UHasselt)
+University of Mostar
+Medical University of Sofia
+University of National and World Economy (UNWE)
+University of Rijeka
+University of Osijek (JOSIP JURAJ STROSSMAYER)
+Frederick University
+University of Economics Prague (VSE)
+Aalborg University (AAU)
+Roskilde University (RUC)
+Tallinn University
+EDHEC Business School
+University of Strasbourg
+Aix-Marseille University (AMU)
+Universite Paris Dauphine (PSL)
+University of Iceland
+Trinity College Dublin (TCD)
+University College Dublin (UCD)
+University of Bologna (Alma Mater Studiorum)
+Sapienza University of Rome
+Polytechnic University of Milan (Politecnico di Milano)
+University of Milan
+University of Latvia
+Vilnius University
+University of Luxembourg
+University of Malta
+Moldova State University
+International University of Monaco (IUM)
+University of Montenegro
+Ss. Cyril and Methodius University of Skopje
+Jagiellonian University
+University of Warsaw
+Warsaw University of Technology
+University of Bucharest
+Babes-Bolyai University
+University of the Republic of San Marino
+University of Belgrade
+Taras Shevchenko National University of Kyiv
+Igor Sikorsky Kyiv Polytechnic Institute (KPI)
+Kharkiv National University (KhNU)
+Lviv Polytechnic National University
+Pontifical Gregorian University
+Pontifical Lateran University
+Pontifical University of the Holy Cross (PUSC)
+Franklin W. Olin College of Engineering
+Gordon Institute (Tufts)
+Thomas Jefferson School of Law
+New England Law | Boston
+A.T. Still University (ATSU)
+Philadelphia College of Osteopathic Medicine (PCOM)
+Touro College of Osteopathic Medicine
+Massachusetts College of Pharmacy and Health Sciences (MCPHS)
+Midwestern University
+Baku State University (BSU)
+Georgian Technical University (GTU)
+National Polytechnic University of Armenia (NPUA)
+University of Novi Sad
+Comenius University Bratislava
+Slovak University of Technology (STU)
+Slovak University of Agriculture in Nitra
+University of Maribor (UM)
+University of Granada (UGR)
+Stockholm University
+Stockholm School of Economics (SSE)
+University of St. Gallen (HSG)
+University of Basel
+University of Bern
+University of Lausanne (UNIL)
+Leiden University
+Utrecht University
+Erasmus University Rotterdam
+University of Amsterdam
+Vrije Universiteit Amsterdam
+Wageningen University & Research
+University of Oslo
+University of Bergen
+Norwegian University of Science and Technology (NTNU)
+University of Lisbon
+University of Porto
+University of Coimbra
+University of Barcelona (UB)
+Complutense University of Madrid (UCM)
+Polytechnic University of Madrid (UPM)
+IE University
+ESADE Business School
+University of Navarra (UNAV)
+Karolinska Institute (KI)
+KTH Royal Institute of Technology
+Uppsala University
+Lund University
+Chalmers University of Technology
+ETH Zurich
+EPFL (École Polytechnique Fédérale de Lausanne)
+University of Zurich (UZH)
+University of Geneva (UNIGE)
+University of Oxford
+University of Cambridge
+Imperial College London
+University College London (UCL)
+London School of Economics (LSE)
+University of Edinburgh
+King's College London (KCL)
+University of Manchester
+University of Bristol
+University of Warwick
+University of Glasgow
+University of Birmingham
+University of Leeds
+University of Nottingham
+University of Sheffield
+University of St Andrews
+University of Bath
+Durham University
+London Business School (LBS)
+Royal College of Art (RCA)
+University College Cork (UCC)
+National University of Ireland Galway (NUIG)
+University of Limerick (UL)
+Dublin City University (DCU)
+Moscow State University (MGU Lomonosov)
+Saint Petersburg State University (SPBU)
+Bauman Moscow State Technical University (BMSTU)
+ITMO University
+National Research University Higher School of Economics (HSE)
+Novosibirsk State University (NSU)
+Middle East Technical University (METU/ODTÜ)
+Boğaziçi University
+Istanbul Technical University (ITU)
+Bilkent University
+Koç University
+Sabancı University
+Hacettepe University
+Istanbul University
+Babeș-Bolyai University (UBB)
+Politehnica University of Bucharest (UPB)
+Alexandru Ioan Cuza University (UAIC)
+University of Latvia (LU)
+Vilnius University (VU)
+University of Luxembourg (UL)
+University of Iceland (HÍ)

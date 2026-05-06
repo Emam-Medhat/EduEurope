@@ -1,0 +1,495 @@
+{
+    "navbar": {
+        "home": "الرئيسية",
+        "countries": "الدول",
+        "universities": "الجامعات",
+        "scholarships": "المنح",
+        "get_started": "ابدأ",
+        "get_started_free": "ابدأ مجاناً",
+        "admin": "المدير",
+        "profile": "الملف الشخصي",
+        "sign_out": "تسجيل الخروج",
+        "sign_in": "تسجيل الدخول",
+        "register": "إنشاء حساب",
+        "english": "English",
+        "arabic": "العربية",
+        "about": "من نحن",
+        "contact": "اتصل بنا",
+        "language": "اللغة",
+        "logout": "تسجيل الخروج",
+        "login": "تسجيل الدخول"
+    },
+    "seo": {
+        "default_title": "إديو أوروبا - الدراسة في أوروبا | المنح والجامعات",
+        "default_description": "ابحث عن المنح والجامعات في أوروبا. بوابتك للتعليم الأوروبي مع فرص تمويل شاملة ومؤسسات عالمية."
+    },
+    "footer": {
+        "description": "دليلك الموثوق للتعليم في أوروبا.",
+        "platform": "المنصة",
+        "company": "الشركة",
+        "about": "من نحن",
+        "contact": "اتصل بنا",
+        "privacy_policy": "سياسة الخصوصية",
+        "terms_of_service": "شروط الخدمة",
+        "stay_updated": "ابق على اطلاع",
+        "newsletter_description": "احصل على تنبيهات المنح والتحديثات.",
+        "email_placeholder": "البريد الإلكتروني",
+        "copyright": " 2026 إديو أوروبا. جميع الحقوق محفوظة.",
+        "twitter": "تويتر",
+        "linkedin": "لينكدإن",
+        "github": "جيت هب"
+    },
+    "universities": {
+        "title": "أفضل الجامعات الأوروبية",
+        "subtitle": "اعثر على جامعتك المثالية",
+        "description": "استكشف الجامعات المرموقة في جميع أنحاء أوروبا مع معلومات شاملة عن البرامج والترتيبات وفرص المنح.",
+        "search_placeholder": "ابحث عن جامعات، برامج، أو دول...",
+        "hero": {
+            "badge": "20+ جامعة مميزة",
+            "title": "الجامعات الأوروبية",
+            "description": "استكشف مؤسسات عالمية تقدم تعليماً استثنائياً وفرصاً بحثية في جميع أنحاء أوروبا."
+        },
+        "stats": {
+            "universities": "إجمالي الجامعات",
+            "countries": "الدول",
+            "programs": "البرامج",
+            "students": "الطلاب الدوليون"
+        },
+        "featured_universities": "الجامعات المميزة",
+        "all_universities": "جميع الجامعات",
+        "no_results": "لم يتم العثور على جامعات تطابق بحثك.",
+        "no_results_description": "حاول تعديل معايير البحث أو تصفح جميع الجامعات المتاحة."
+    },
+    "scholarships": {
+        "title": "المنح الأوروبية",
+        "subtitle": "اعثر على التمويل المثالي",
+        "description": "استكشف فرص المنح الشاملة في المؤسسات الأوروبية. اعثر على تمويل لدراستك في أوروبا.",
+        "search_placeholder": "ابحث عن منح، مقدمين، أو مجالات...",
+        "hero": {
+            "badge": "39+ منحة نشطة",
+            "title": "الدراسة في أوروبا",
+            "description": "احصل على منح ممولة بالكامل ومنح ممولة جزئياً للطلاب الدوليين في الجامعات الأوروبية."
+        },
+        "stats": {
+            "funding": "إجمالي التمويل المتاح",
+            "scholarships": "المنح النشطة",
+            "success_rate": "معدل النجاح",
+            "countries": "الدول المشمولة"
+        },
+        "featured_scholarships": "المنح المميزة",
+        "all_scholarships": "جميع المنح",
+        "no_results": "لم يتم العثور على منح تطابق بحثك.",
+        "no_results_description": "حاول تعديل معايير البحث أو تصفح جميع المنح المتاحة."
+    },
+    "home": {
+        "title": "الدراسة في أوروبا",
+        "subtitle": "بوابتك للتعليم العالمي",
+        "description": "احصل على قاعدة البيانات الشاملة الأكثر للمنح الدراسية الأوروبية والجامعات. من المنح الحكومية إلى التمويل الخاص بالجامعات، كل ذلك في مكان واحد.",
+        "stats": {
+            "institutions": "مؤسسات موثقة",
+            "scholarships": "منح نشطة",
+            "destinations": "وجهات أوروبية",
+            "funding": "إجمالي التمويل",
+            "success_rate": "معدل النجاح"
+        },
+        "search_placeholder": "ابحث عن مقدم، عنوان، أو مجال...",
+        "featured_scholarships": "المنح المميزة",
+        "explore_countries": "استكشف الدول",
+        "top_universities": "أفضل الجامعات",
+        "hero": {
+            "badge": "المنح المميزة",
+            "subtitle": "منصة التعليم الأولى في أوروبا",
+            "title_line1": "مستقبلك",
+            "title_line2": "يبدأ هنا",
+            "description": "احصل على <span class=\"font-bold text-orange-600\">2,500+</span> جامعة موثقة و <span class=\"font-bold text-amber-600\">15,000+</span> منحة نشطة في جميع أنحاء أوروبا. ابدأ رحلتك التعليمية اليوم.",
+            "search": {
+                "placeholder": "ابحث عن منح، جامعات، أو دول..."
+            }
+        },
+        "search": {
+            "placeholder": "ابحث عن جامعات، برامج، منح دراسية...",
+            "button": "بحث"
+        },
+        "trust": {
+            "title": "أكثر من 100,000 طالب يثقون بنا"
+        },
+        "why_choose": {
+            "title": "لماذا تختارنا",
+            "subtitle": "كل ما تحتاجه،في مكان واحد",
+            "description": "بنينا منصة التعليم الأكثر شمولاً في أوروبا، موثوقة من قبل الطلاب في جميع أنحاء العالم."
+        },
+        "features": {
+            "verified_data": {
+                "title": "بيانات موثقة",
+                "description": "تكاملات API مباشرة مع أكثر من 2,500 قاعدة بيانات جامعية رسمية تضمن دقة 100% وتحديثات فورية."
+            },
+            "real_time_alerts": {
+                "title": "تنبيهات فورية",
+                "description": "إشعارات فورية لفتح المنح والمواعيد النهائية للطلب وتحديثات القبول."
+            },
+            "global_network": {
+                "title": "شبكة عالمية",
+                "description": "انضم إلى أكثر من 100,000 طالب ناجح في 54 دولة حققوا أحلامهم التعليمية من خلال منصتنا."
+            },
+            "expert_support": {
+                "title": "دعم خبراء",
+                "description": "إرشادات على مدار الساعة من مستشاري التعليم ذوي الخبرة العميقة في القبول الأوروبي."
+            }
+        },
+        "destinations": {
+            "title": "الوجهات",
+            "subtitle": "ادرس في جميع أنحاء أرقى وجهات أوروبا",
+            "description": "استكشف فرص التعليم من الدرجة الأولى في الوجهات الأوروبية الأكثر شهرة.",
+            "explore_all": "استكشف الكل",
+            "universities": "الجامعات",
+            "scholarships": "المنح"
+        },
+        "universities": {
+            "title": "أفضل المؤسسات",
+            "subtitle": "جامعات من الدرجة الأولى",
+            "description": "مؤسسات متميزة معترف بها عالمياً للتميز الأكاديمي والابتكار البحثي.",
+            "ranking": "تصنيف",
+            "explore_all": "استكشف جميع الجامعات"
+        },
+        "cta": {
+            "subtitle": "انضم إلى أكثر من 100,000 طالب ناجح",
+            "title": "هل أنت مستعد لتحويل",
+            "subtitle2": "مستقبلك؟",
+            "description": "ابدأ رحلتك إلى أرقى الجامعات الأوروبية. اكتشف برنامجك المثالي، تقدم بثقة، وحقق أحلامك الأكاديمية.",
+            "get_started": "ابدأ مجاناً",
+            "watch_how": "شاهد كيف يعمل",
+            "trusted_by": "موثوق من قبل المؤسسات الرائدة"
+        }
+    },
+    "countries": {
+        "title": "الدراسة في الدول الأوروبية",
+        "subtitle": "اكتشف وجهتك الدراسية المثالية",
+        "description": "استكشف معلومات شاملة عن الدول الأوروبية، أنظمتها التعليمية، أفضل الجامعات، وفرص المنح. اعثر على الوجهة المثالية لرحلتك الأكاديمية.",
+        "search_placeholder": "ابحث عن دول، جامعات، أو برامج...",
+        "hero": {
+            "badge": "27 دولة متاحة",
+            "title": "الدراسة في أوروبا",
+            "description": "اكتشف تعليماً عالمياً في 27 دولة أوروبية مع فرص منح شاملة وجامعات مرموقة."
+        },
+        "stats": {
+            "countries": "الدول",
+            "universities": "أفضل الجامعات",
+            "scholarships": "المنح المتاحة",
+            "students": "الطلاب الدوليين"
+        },
+        "featured_countries": "الدول المميزة",
+        "all_countries": "جميع الدول الأوروبية",
+        "no_results": "لم يتم العثور على دول تطابق بحثك.",
+        "no_results_description": "حاول تعديل معايير البحث أو تصفح جميع الدول المتاحة.",
+        "clear_search": "مسح البحث",
+        "study_in": "الدراسة في :country",
+        "welcome_description": "مرحباً بك في المركز التعليمي لهذا البلد الجميل.",
+        "key_opportunities": "الفرص الرئيسية",
+        "opportunities_updating": "يتم حالياً تحديث الفرص الدراسية التفصيلية لهذه المنطقة.",
+        "top_universities": "أفضل الجامعات",
+        "popular_fields": "المجالات الشائعة للدراسة",
+        "cost_of_living": "تكاليف المعيشة",
+        "monthly_rent": "الإيجار الشهري",
+        "food_dining": "الطعام والمطاعم",
+        "transport": "المواصلات",
+        "insurance": "التأمين الصحي",
+        "total_estimate": "إجمالي التقدير الشهري",
+        "ready_to_apply": "هل أنت مستعد للتقديم؟",
+        "cta_description": "ابدأ رحلتك اليوم بتصفح البرامج النشطة في :country.",
+        "capital": "العاصمة",
+        "currency": "العملة",
+        "language": "اللغة الأساسية",
+        "study_levels": "مستويات الدراسة المتاحة",
+        "country_info": "معلومات سريعة عن الدولة",
+        "quick_actions": "إجراءات سريعة",
+        "apply_now": "قدم الآن",
+        "browse_universities": "تصفح الجامعات",
+        "view_universities": "عرض الجامعات",
+        "hero_subtitle": "اكتشف أنظمة تعليمية عالمية وجامعات مرموقة في وجهتك المختارة.",
+        "about_studying": "عن الدراسة في :country",
+        "requirements": "متطلبات القبول",
+        "language_requirements": "متطلبات اللغة",
+        "academic_requirements": "المتطلبات الأكاديمية",
+        "financial_requirements": "المتطلبات المالية",
+        "visa_info": "معلومات التأشيرة",
+        "language_default": "إتقان اللغة الإنجليزية أو اللغة المحلية مطلوب عادةً (IELTS/TOEFL).",
+        "academic_default": "شهادة ثانوية عامة معترف بها أو درجة سابقة بتقدير جيد.",
+        "financial_default": "إثبات وجود أموال كافية لتغطية نفقات المعيشة والرسوم الدراسية.",
+        "visa_default": "تأشيرة طالب مطلوبة للطلاب من خارج الاتحاد الأوروبي. يجب التقديم مبكراً.",
+        "tips": "نصائح للنجاح",
+        "tip_1": "ابحث عن الجامعات قبل 12 شهراً على الأقل من التقديم.",
+        "tip_2": "تحقق من متطلبات اللغة المحددة للبرنامج الذي اخترته.",
+        "tip_3": "ابحث عن المنح الحكومية الخاصة بالدولة.",
+        "fields": {
+            "engineering": "الهندسة",
+            "business": "الأعمال",
+            "medicine": "الطب",
+            "computer_science": "علوم الحاسوب",
+            "arts": "الفنون",
+            "law": "القانون"
+        },
+        "levels_list": "بكالوريوس، ماجستير، دكتوراه",
+        "per_month": "شهرياً"
+    },
+    "universities": {
+        "title": "أفضل الجامعات",
+        "subtitle": "تعليم عالمي المستوى",
+        "description": "استكشف الجامعات الرائدة في جميع أنحاء أوروبا التي تقدم برامج استثنائية وفرصاً بحثية.",
+        "search_placeholder": "ابحث عن جامعات، برامج، أو مواقع...",
+        "programs": "البرامج",
+        "scholarships": "المنح",
+        "students": "الطلاب",
+        "no_results": "لا توجد جامعات مطابقة لبحثك",
+        "no_results_description": "جرب البحث عن جامعة أو برنامج مختلف.",
+        "clear_search": "مسح البحث",
+        "hero": {
+            "badge": "تصنيفات موثقة 2026",
+            "title": "استكشف مؤسسات من الدرجة الأولى",
+            "description": "احصل على بيانات مؤسسية موثقة لأكثر من 2,500+ جامعة في جميع أنحاء النظام البيئي العالمي."
+        },
+        "search": {
+            "placeholder": "ابحث بالاسم، المدينة، أو التخصص..."
+        },
+        "filters": {
+            "all_countries": "جميع الدول",
+            "institution_type": "نوع المؤسسة",
+            "public_university": "جامعة حكومية",
+            "private_college": "كلية خاصة",
+            "technical_institute": "معهد تقني"
+        }
+    },
+    "scholarships": {
+        "title": "المنح الدراسية",
+        "subtitle": "تمويل أحلامك",
+        "description": "تصفح فرص المنح الشاملة في المؤسسات الأوروبية. ابحث عن التمويل المثالي لرحلتك الأكاديمية.",
+        "search_placeholder": "ابحث عن منح، مقدمين، أو مجالات...",
+        "hero": {
+            "badge": "المنح المميزة"
+        },
+        "funding_type": "نوع التمويل",
+        "degree": "الدرجة",
+        "country": "الدولة",
+        "deadline": "الموعد النهائي",
+        "amount": "المبلغ",
+        "apply": "قدم الآن",
+        "view_details": "عرض التفاصيل",
+        "full_funding": "تمويل كامل",
+        "partial_funding": "تمويل جزئي",
+        "bachelor": "بكالوريوس",
+        "master": "ماجستير",
+        "phd": "دكتوراه",
+        "no_results": "لا توجد منح مطابقة لبحثك",
+        "no_results_description": "حاول تعديل معايير البحث أو تصفح جميع الفرص.",
+        "clear_search": "مسح البحث",
+        "explore_scholarships": "استكشف المنح"
+    },
+    "auth": {
+        "login_title": "مرحباً بعودتك",
+        "login_description": "سجل الدخول إلى حساب إديو أوروبا الخاص بك",
+        "register_title": "إنشاء حساب",
+        "register_description": "ابدأ رحلتك إلى التعليم الأوروبي",
+        "login_button": "تسجيل الدخول",
+        "register_button": "إنشاء حساب",
+        "dont_have_account": "ليس لديك حساب؟",
+        "email": "البريد الإلكتروني",
+        "email_placeholder": "بريدك@الإلكتروني.com",
+        "password": "كلمة المرور",
+        "password_placeholder": "••••••••",
+        "confirm_password": "تأكيد كلمة المرور",
+        "full_name": "الاسم الكامل",
+        "name_placeholder": "محمد أحمد",
+        "remember_me": "تذكرني",
+        "forgot_password": "نسيت كلمة المرور؟",
+        "sign_in": "تسجيل الدخول",
+        "sign_up_free": "إنشاء حساب مجاناً",
+        "no_account": "ليس لديك حساب؟",
+        "create_account": "إنشاء حساب",
+        "terms_agreement": "أوافق على :terms و :privacy",
+        "terms": "الشروط",
+        "privacy_policy": "سياسة الخصوصية",
+        "already_have_account": "لديك حساب بالفعل؟",
+        "login": "تسجيل الدخول",
+        "register": "إنشاء حساب",
+        "logout": "تسجيل الخروج"
+    },
+    "scholarship_detail": {
+        "about": "عن هذه الفرصة",
+        "eligibility": "الأهلية والمستندات",
+        "requirements_title": "المتطلبات",
+        "documents_required": "المستندات المطلوبة",
+        "application_deadline": "الموعد النهائي للتقديم",
+        "funding_type": "نوع التمويل",
+        "degree_level": "مستوى الدرجة",
+        "country": "الدولة",
+        "provider": "المقدم",
+        "scholarship_value": "قيمة المنحة",
+        "offered_by": "مقدم من قبل",
+        "monthly_stipend": "البدل الشهري",
+        "age_requirement": "متطلبات العمر",
+        "start_application": "بدء التقديم",
+        "official_portal": "رابط البوابة الرسمية. تحقق دائماً من الشروط في موقع المقدم.",
+        "pro_tip": "نصيحة احترافية",
+        "pro_tip_description": "التقديم المبكر يزيد من فرص اختيارك. تأكد من ترجمة جميع المستندات وتصديقها.",
+        "back_to_scholarships": "العودة إلى المنح",
+        "description_coming_soon": "وصف تفصيلي قريباً.",
+        "governmental": "حكومي",
+        "verified_source": "مصدر رسمي موثق",
+        "provider_type": "نوع المقدم",
+        "verification_status": "حالة التحقق",
+        "requirements": {
+            "passport": "جواز سفر صالح أو بطاقة هوية وطنية",
+            "transcripts": "السجلات الأكاديمية (الثانوية أو البكالوريوس)",
+            "english_proficiency": "إثبات إتقان اللغة الإنجليزية (IELTS/TOEFL)",
+            "motivation_letter": "خطاب تحفيز (بيان الهدف)",
+            "recommendation_letters": "خطابات توصية (عادة 2)"
+        }
+    },
+    "forms": {
+        "submit": "إرسال",
+        "cancel": "إلغاء",
+        "save": "حفظ",
+        "edit": "تعديل",
+        "delete": "حذف",
+        "loading": "جاري التحميل...",
+        "error": "خطأ",
+        "success": "نجح",
+        "required_field": "هذا الحقل مطلوب",
+        "invalid_email": "يرجى إدخال بريد إلكتروني صالح",
+        "password_min_length": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+        "password_confirmation": "تأكيد كلمة المرور لا يتطابق"
+    },
+    "validation": {
+        "required": "هذا الحقل مطلوب.",
+        "email": "يرجى إدخال بريد إلكتروني صالح.",
+        "min": "يجب أن يكون على الأقل :min حرف.",
+        "max": "يجب ألا يتجاوز :max حرف.",
+        "unique": "هذا :attribute مستخدم بالفعل.",
+        "confirmed": "تأكيد كلمة المرور لا يتطابق."
+    },
+    "common": {
+        "loading": "جاري التحميل...",
+        "search": "بحث",
+        "filter": "تصفية",
+        "sort": "ترتيب",
+        "all": "الكل",
+        "none": "لا شيء",
+        "yes": "نعم",
+        "no": "لا",
+        "international": "دولي",
+        "edit": "تعديل",
+        "delete": "حذف",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "submit": "إرسال",
+        "back": "رجوع",
+        "next": "التالي",
+        "previous": "السابق",
+        "close": "إغلاق",
+        "open": "فتح",
+        "view": "عرض",
+        "view_details": "عرض التفاصيل",
+        "share": "مشاركة",
+        "download": "تحميل",
+        "print": "طباعة",
+        "copy": "نسخ",
+        "more": "المزيد",
+        "less": "أقل",
+        "read_more": "قراءة المزيد",
+        "show_less": "عرض أقل",
+        "select_all": "تحديد الكل",
+        "clear_all": "مسح الكل",
+        "reset": "إعادة تعيين",
+        "page_not_found": "الصفحة غير موجودة",
+        "server_error": "خطأ في الخادم",
+        "access_denied": "الوصول مرفوض",
+        "welcome": "مرحباً",
+        "thank_you": "شكراً لك",
+        "congratulations": "تهانينا",
+        "error_occurred": "حدث خطأ",
+        "try_again": "حاول مرة أخرى",
+        "contact_support": "اتصل بالدعم",
+        "varies": "متنوع",
+        "europe": "أوروبا",
+        "view_all": "عرض الكل"
+    },
+    "dates": {
+        "today": "اليوم",
+        "yesterday": "أمس",
+        "tomorrow": "غداً",
+        "this_week": "هذا الأسبوع",
+        "this_month": "هذا الشهر",
+        "this_year": "هذا العام",
+        "last_week": "الأسبوع الماضي",
+        "last_month": "الشهر الماضي",
+        "last_year": "العام الماضي",
+        "deadline": "الموعد النهائي",
+        "rolling": "مستمر",
+        "expired": "منتهي",
+        "upcoming": "قادم",
+        "available": "متاح",
+        "years": "سنوات"
+    },
+    "universities_detail": {
+        "back_to_directory": "العودة إلى الدليل",
+        "institution_type": "مؤسسة :type",
+        "public": "حكومية",
+        "qs_ranking": "تصنيف QS",
+        "verified_partner": "شريك موثق",
+        "tabs": {
+            "overview": "نظرة عامة",
+            "programs": "البرامج",
+            "scholarships": "المنح",
+            "requirements": "المتطلبات"
+        },
+        "institutional_profile": "الملف المؤسسي",
+        "no_description": "لا يوجد وصف متاح بعد.",
+        "stats": {
+            "founded": "تأسست",
+            "students": "الطلاب",
+            "acceptance": "القبول",
+            "programs": "البرامج"
+        },
+        "features": {
+            "excellence_hub": {
+                "title": "مركز التميز",
+                "description": "معترف بها للتميز البحثي وهيئة التدريس من الدرجة الأولى في تخصصات متعددة."
+            },
+            "global_network": {
+                "title": "الشبكة العالمية",
+                "description": "شراكات قوية مع الجامعات والشركات الرائدة في جميع أنحاء العالم."
+            }
+        }
+    },
+    "seo": {
+        "default_title": "إديو أوروبا - الدراسة في أوروبا",
+        "default_description": "بوابتك للتعليم في أوروبا. اكتشف أفضل الجامعات وفرص المنح الدراسية في جميع أنحاء أوروبا.",
+        "home_title": "الدراسة في أوروبا - منح وجامعات",
+        "home_description": "ابحث عن أفضل المنح والجامعات في أوروبا. قاعدة بيانات شاملة مع فرص تمويل للطلاب الدوليين.",
+        "countries_title": "الدول الأوروبية - وجهات دراسية",
+        "countries_description": "استكشف الدول الأوروبية للتعليم العالي. ابحث عن جامعات وبرامج وفرص منح حسب الدولة.",
+        "universities_title": "أفضل الجامعات الأوروبية",
+        "universities_description": "اكتشف الجامعات الرائدة في جميع أنحاء أوروبا. ابحث عن برامج ومتطلبات القبول وفرص المنح.",
+        "scholarships_title": "المنح الأوروبية - فرص التمويل",
+        "scholarships_description": "تصفح فرص المنح الشاملة في المؤسسات الأوروبية. ابحث عن تمويل لدراستك في أوروبا."
+    },
+    "profile": {
+        "title": "ملفي الشخصي",
+        "description": "إدارة إعدادات الحساب وتفضيلاتك",
+        "personal_information": "المعلومات الشخصية",
+        "full_name": "الاسم الكامل",
+        "email_address": "البريد الإلكتروني",
+        "save_changes": "حفظ التغييرات",
+        "preferences": "التفضيلات",
+        "email_notifications": "الإشعارات البريدية",
+        "email_notifications_description": "تلقي تحديثات حول المنح والمواعيد النهائية",
+        "profile_visibility": "رؤية الملف الشخصي",
+        "profile_visibility_description": "اجعل ملفك الشخصي مرئياً للجامعات",
+        "member_since": "عضو منذ",
+        "saved_universities": "الجامعات المحفوظة",
+        "applications": "الطلبات",
+        "quick_links": "روابط سريعة",
+        "browse_universities": "تصفح الجامعات",
+        "find_scholarships": "ابحث عن منح",
+        "compare_institutions": "قارن المؤسسات"
+    }
+}

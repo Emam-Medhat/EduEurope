@@ -1,0 +1,1846 @@
+[
+    {
+        "id": 1,
+        "name_en": "Harvard University"
+    },
+    {
+        "id": 2,
+        "name_en": "Yale University"
+    },
+    {
+        "id": 3,
+        "name_en": "Princeton University"
+    },
+    {
+        "id": 4,
+        "name_en": "Columbia University"
+    },
+    {
+        "id": 5,
+        "name_en": "University of Pennsylvania"
+    },
+    {
+        "id": 6,
+        "name_en": "Cornell University"
+    },
+    {
+        "id": 7,
+        "name_en": "Dartmouth College"
+    },
+    {
+        "id": 8,
+        "name_en": "Brown University"
+    },
+    {
+        "id": 9,
+        "name_en": "Massachusetts Institute of Technology (MIT)"
+    },
+    {
+        "id": 10,
+        "name_en": "Stanford University"
+    },
+    {
+        "id": 11,
+        "name_en": "California Institute of Technology (Caltech)"
+    },
+    {
+        "id": 12,
+        "name_en": "Carnegie Mellon University"
+    },
+    {
+        "id": 13,
+        "name_en": "Georgia Institute of Technology"
+    },
+    {
+        "id": 14,
+        "name_en": "Rensselaer Polytechnic Institute (RPI)"
+    },
+    {
+        "id": 15,
+        "name_en": "Worcester Polytechnic Institute (WPI)"
+    },
+    {
+        "id": 16,
+        "name_en": "Stevens Institute of Technology"
+    },
+    {
+        "id": 17,
+        "name_en": "Illinois Institute of Technology"
+    },
+    {
+        "id": 18,
+        "name_en": "Rose-Hulman Institute of Technology"
+    },
+    {
+        "id": 19,
+        "name_en": "Colorado School of Mines"
+    },
+    {
+        "id": 20,
+        "name_en": "Michigan Technological University"
+    },
+    {
+        "id": 21,
+        "name_en": "Missouri University of Science & Technology"
+    },
+    {
+        "id": 22,
+        "name_en": "New Mexico Institute of Mining & Technology"
+    },
+    {
+        "id": 23,
+        "name_en": "University of California, Berkeley"
+    },
+    {
+        "id": 24,
+        "name_en": "University of California, Los Angeles (UCLA)"
+    },
+    {
+        "id": 25,
+        "name_en": "University of Michigan"
+    },
+    {
+        "id": 26,
+        "name_en": "University of Virginia"
+    },
+    {
+        "id": 27,
+        "name_en": "University of North Carolina at Chapel Hill"
+    },
+    {
+        "id": 28,
+        "name_en": "Harvard University"
+    },
+    {
+        "id": 29,
+        "name_en": "Yale University"
+    },
+    {
+        "id": 30,
+        "name_en": "Princeton University"
+    },
+    {
+        "id": 31,
+        "name_en": "Columbia University"
+    },
+    {
+        "id": 32,
+        "name_en": "University of Pennsylvania"
+    },
+    {
+        "id": 33,
+        "name_en": "Cornell University"
+    },
+    {
+        "id": 34,
+        "name_en": "Dartmouth College"
+    },
+    {
+        "id": 35,
+        "name_en": "Brown University"
+    },
+    {
+        "id": 36,
+        "name_en": "Massachusetts Institute of Technology (MIT)"
+    },
+    {
+        "id": 37,
+        "name_en": "Stanford University"
+    },
+    {
+        "id": 38,
+        "name_en": "California Institute of Technology (Caltech)"
+    },
+    {
+        "id": 39,
+        "name_en": "Carnegie Mellon University"
+    },
+    {
+        "id": 40,
+        "name_en": "Georgia Institute of Technology"
+    },
+    {
+        "id": 41,
+        "name_en": "Rensselaer Polytechnic Institute (RPI)"
+    },
+    {
+        "id": 42,
+        "name_en": "Worcester Polytechnic Institute (WPI)"
+    },
+    {
+        "id": 43,
+        "name_en": "Stevens Institute of Technology"
+    },
+    {
+        "id": 44,
+        "name_en": "Illinois Institute of Technology"
+    },
+    {
+        "id": 45,
+        "name_en": "Rose-Hulman Institute of Technology"
+    },
+    {
+        "id": 46,
+        "name_en": "Colorado School of Mines"
+    },
+    {
+        "id": 47,
+        "name_en": "Michigan Technological University"
+    },
+    {
+        "id": 48,
+        "name_en": "Missouri University of Science & Technology"
+    },
+    {
+        "id": 49,
+        "name_en": "New Mexico Institute of Mining & Technology"
+    },
+    {
+        "id": 50,
+        "name_en": "University of California, Berkeley"
+    },
+    {
+        "id": 51,
+        "name_en": "University of California, Los Angeles (UCLA)"
+    },
+    {
+        "id": 52,
+        "name_en": "University of Michigan"
+    },
+    {
+        "id": 53,
+        "name_en": "University of Virginia"
+    },
+    {
+        "id": 54,
+        "name_en": "University of North Carolina at Chapel Hill"
+    },
+    {
+        "id": 55,
+        "name_en": "Harvard University"
+    },
+    {
+        "id": 56,
+        "name_en": "Yale University"
+    },
+    {
+        "id": 57,
+        "name_en": "Princeton University"
+    },
+    {
+        "id": 58,
+        "name_en": "Columbia University"
+    },
+    {
+        "id": 59,
+        "name_en": "University of Pennsylvania"
+    },
+    {
+        "id": 60,
+        "name_en": "Cornell University"
+    },
+    {
+        "id": 61,
+        "name_en": "Dartmouth College"
+    },
+    {
+        "id": 62,
+        "name_en": "Brown University"
+    },
+    {
+        "id": 63,
+        "name_en": "Massachusetts Institute of Technology (MIT)"
+    },
+    {
+        "id": 64,
+        "name_en": "Stanford University"
+    },
+    {
+        "id": 65,
+        "name_en": "California Institute of Technology (Caltech)"
+    },
+    {
+        "id": 66,
+        "name_en": "Carnegie Mellon University"
+    },
+    {
+        "id": 67,
+        "name_en": "Georgia Institute of Technology"
+    },
+    {
+        "id": 68,
+        "name_en": "Rensselaer Polytechnic Institute (RPI)"
+    },
+    {
+        "id": 69,
+        "name_en": "Worcester Polytechnic Institute (WPI)"
+    },
+    {
+        "id": 70,
+        "name_en": "Stevens Institute of Technology"
+    },
+    {
+        "id": 71,
+        "name_en": "Illinois Institute of Technology"
+    },
+    {
+        "id": 72,
+        "name_en": "Rose-Hulman Institute of Technology"
+    },
+    {
+        "id": 73,
+        "name_en": "Colorado School of Mines"
+    },
+    {
+        "id": 74,
+        "name_en": "Michigan Technological University"
+    },
+    {
+        "id": 75,
+        "name_en": "Missouri University of Science & Technology"
+    },
+    {
+        "id": 76,
+        "name_en": "New Mexico Institute of Mining & Technology"
+    },
+    {
+        "id": 77,
+        "name_en": "University of California, Berkeley"
+    },
+    {
+        "id": 78,
+        "name_en": "University of California, Los Angeles (UCLA)"
+    },
+    {
+        "id": 79,
+        "name_en": "University of Michigan"
+    },
+    {
+        "id": 80,
+        "name_en": "University of Virginia"
+    },
+    {
+        "id": 81,
+        "name_en": "University of North Carolina at Chapel Hill"
+    },
+    {
+        "id": 82,
+        "name_en": "United States Military Academy (West Point)"
+    },
+    {
+        "id": 83,
+        "name_en": "United States Naval Academy (Annapolis)"
+    },
+    {
+        "id": 84,
+        "name_en": "United States Air Force Academy (USAFA)"
+    },
+    {
+        "id": 85,
+        "name_en": "United States Coast Guard Academy"
+    },
+    {
+        "id": 86,
+        "name_en": "United States Merchant Marine Academy (USMMA)"
+    },
+    {
+        "id": 87,
+        "name_en": "Virginia Military Institute (VMI)"
+    },
+    {
+        "id": 88,
+        "name_en": "Norwich University"
+    },
+    {
+        "id": 89,
+        "name_en": "Citadel Military College"
+    },
+    {
+        "id": 90,
+        "name_en": "Yeshiva University"
+    },
+    {
+        "id": 91,
+        "name_en": "Rockefeller University"
+    },
+    {
+        "id": 92,
+        "name_en": "Clark University"
+    },
+    {
+        "id": 93,
+        "name_en": "Brandeis University"
+    },
+    {
+        "id": 94,
+        "name_en": "Babson College"
+    },
+    {
+        "id": 95,
+        "name_en": "Bentley University"
+    },
+    {
+        "id": 96,
+        "name_en": "Olin College of Engineering"
+    },
+    {
+        "id": 97,
+        "name_en": "Barnard College (Columbia)"
+    },
+    {
+        "id": 98,
+        "name_en": "Wesleyan University"
+    },
+    {
+        "id": 99,
+        "name_en": "Reed College"
+    },
+    {
+        "id": 100,
+        "name_en": "Skidmore College"
+    },
+    {
+        "id": 101,
+        "name_en": "Union College"
+    },
+    {
+        "id": 102,
+        "name_en": "Hobart and William Smith Colleges"
+    },
+    {
+        "id": 103,
+        "name_en": "St. Lawrence University"
+    },
+    {
+        "id": 104,
+        "name_en": "Bates College"
+    },
+    {
+        "id": 105,
+        "name_en": "Colorado College"
+    },
+    {
+        "id": 106,
+        "name_en": "Davidson College"
+    },
+    {
+        "id": 107,
+        "name_en": "DePauw University"
+    },
+    {
+        "id": 108,
+        "name_en": "Furman University"
+    },
+    {
+        "id": 109,
+        "name_en": "Rhodes College"
+    },
+    {
+        "id": 110,
+        "name_en": "Sewanee University of the South"
+    },
+    {
+        "id": 111,
+        "name_en": "Washington and Lee University"
+    },
+    {
+        "id": 112,
+        "name_en": "University of California, Merced"
+    },
+    {
+        "id": 113,
+        "name_en": "California State University, Long Beach"
+    },
+    {
+        "id": 114,
+        "name_en": "San Diego State University (SDSU)"
+    },
+    {
+        "id": 115,
+        "name_en": "San Jose State University (SJSU)"
+    },
+    {
+        "id": 116,
+        "name_en": "Cal Poly San Luis Obispo"
+    },
+    {
+        "id": 117,
+        "name_en": "Cal Poly Pomona"
+    },
+    {
+        "id": 118,
+        "name_en": "University of Cincinnati"
+    },
+    {
+        "id": 119,
+        "name_en": "University of Toledo"
+    },
+    {
+        "id": 120,
+        "name_en": "Wright State University"
+    },
+    {
+        "id": 121,
+        "name_en": "University of Dayton"
+    },
+    {
+        "id": 122,
+        "name_en": "University of Massachusetts Boston"
+    },
+    {
+        "id": 123,
+        "name_en": "University of Massachusetts Lowell"
+    },
+    {
+        "id": 124,
+        "name_en": "University of Massachusetts Dartmouth"
+    },
+    {
+        "id": 125,
+        "name_en": "University of Wisconsin-Green Bay"
+    },
+    {
+        "id": 126,
+        "name_en": "University of Wisconsin-Eau Claire"
+    },
+    {
+        "id": 127,
+        "name_en": "University of Wisconsin-La Crosse"
+    },
+    {
+        "id": 128,
+        "name_en": "University of Wisconsin-Oshkosh"
+    },
+    {
+        "id": 129,
+        "name_en": "Marquette University"
+    },
+    {
+        "id": 130,
+        "name_en": "University of Georgia"
+    },
+    {
+        "id": 131,
+        "name_en": "Georgia Gwinnett College"
+    },
+    {
+        "id": 132,
+        "name_en": "Kennesaw State University"
+    },
+    {
+        "id": 133,
+        "name_en": "University of Louisiana at Lafayette"
+    },
+    {
+        "id": 134,
+        "name_en": "Louisiana Tech University"
+    },
+    {
+        "id": 135,
+        "name_en": "Grambling State University"
+    },
+    {
+        "id": 136,
+        "name_en": "University of Memphis"
+    },
+    {
+        "id": 137,
+        "name_en": "Middle Tennessee State University (MTSU)"
+    },
+    {
+        "id": 138,
+        "name_en": "Tennessee Tech University"
+    },
+    {
+        "id": 139,
+        "name_en": "East Tennessee State University (ETSU)"
+    },
+    {
+        "id": 140,
+        "name_en": "University of South Alabama"
+    },
+    {
+        "id": 141,
+        "name_en": "Jacksonville State University"
+    },
+    {
+        "id": 142,
+        "name_en": "Troy University"
+    },
+    {
+        "id": 143,
+        "name_en": "University of South Mississippi"
+    },
+    {
+        "id": 144,
+        "name_en": "Alcorn State University"
+    },
+    {
+        "id": 145,
+        "name_en": "University of Central Arkansas"
+    },
+    {
+        "id": 146,
+        "name_en": "Arkansas Tech University"
+    },
+    {
+        "id": 147,
+        "name_en": "University of Northern Iowa (UNI)"
+    },
+    {
+        "id": 148,
+        "name_en": "South Dakota State University (SDSU)"
+    },
+    {
+        "id": 149,
+        "name_en": "North Dakota State University (NDSU)"
+    },
+    {
+        "id": 150,
+        "name_en": "University of South Dakota (USD)"
+    },
+    {
+        "id": 151,
+        "name_en": "New Mexico Highlands University"
+    },
+    {
+        "id": 152,
+        "name_en": "Western New Mexico University"
+    },
+    {
+        "id": 153,
+        "name_en": "University of Alaska Anchorage"
+    },
+    {
+        "id": 154,
+        "name_en": "University of Alaska Southeast"
+    },
+    {
+        "id": 155,
+        "name_en": "Hawaii Pacific University"
+    },
+    {
+        "id": 156,
+        "name_en": "University of Hawaii at Hilo"
+    },
+    {
+        "id": 157,
+        "name_en": "CUNY City College of New York (CCNY)"
+    },
+    {
+        "id": 158,
+        "name_en": "Hunter College (CUNY)"
+    },
+    {
+        "id": 159,
+        "name_en": "Brooklyn College (CUNY)"
+    },
+    {
+        "id": 160,
+        "name_en": "Queens College (CUNY)"
+    },
+    {
+        "id": 161,
+        "name_en": "The Graduate Center (CUNY)"
+    },
+    {
+        "id": 162,
+        "name_en": "Liberty University"
+    },
+    {
+        "id": 163,
+        "name_en": "Regent University"
+    },
+    {
+        "id": 164,
+        "name_en": "Oral Roberts University (ORU)"
+    },
+    {
+        "id": 165,
+        "name_en": "Abilene Christian University (ACU)"
+    },
+    {
+        "id": 166,
+        "name_en": "Pepperdine University (Malibu)"
+    },
+    {
+        "id": 167,
+        "name_en": "Azusa Pacific University (APU)"
+    },
+    {
+        "id": 168,
+        "name_en": "Biola University"
+    },
+    {
+        "id": 169,
+        "name_en": "Wheaton College (Illinois)"
+    },
+    {
+        "id": 170,
+        "name_en": "Calvin University"
+    },
+    {
+        "id": 171,
+        "name_en": "Gordon College"
+    },
+    {
+        "id": 172,
+        "name_en": "Oklahoma State University"
+    },
+    {
+        "id": 173,
+        "name_en": "University of Oklahoma"
+    },
+    {
+        "id": 174,
+        "name_en": "University of New Mexico (UNM)"
+    },
+    {
+        "id": 175,
+        "name_en": "Montana State University-Billings"
+    },
+    {
+        "id": 176,
+        "name_en": "Weber State University"
+    },
+    {
+        "id": 177,
+        "name_en": "Utah Valley University (UVU)"
+    },
+    {
+        "id": 178,
+        "name_en": "Southern Utah University (SUU)"
+    },
+    {
+        "id": 179,
+        "name_en": "University of Wyoming (UW)"
+    },
+    {
+        "id": 180,
+        "name_en": "Eastern Washington University (EWU)"
+    },
+    {
+        "id": 181,
+        "name_en": "Western Washington University (WWU)"
+    },
+    {
+        "id": 182,
+        "name_en": "Washington State University (WSU)"
+    },
+    {
+        "id": 183,
+        "name_en": "Portland State University (PSU)"
+    },
+    {
+        "id": 184,
+        "name_en": "Southern Oregon University"
+    },
+    {
+        "id": 185,
+        "name_en": "Western Oregon University"
+    },
+    {
+        "id": 186,
+        "name_en": "University of Dundee"
+    },
+    {
+        "id": 187,
+        "name_en": "University of Strathclyde"
+    },
+    {
+        "id": 188,
+        "name_en": "University of Surrey"
+    },
+    {
+        "id": 189,
+        "name_en": "Brunel University London"
+    },
+    {
+        "id": 190,
+        "name_en": "City, University of London"
+    },
+    {
+        "id": 191,
+        "name_en": "Goldsmiths, University of London"
+    },
+    {
+        "id": 192,
+        "name_en": "Royal Holloway, University of London"
+    },
+    {
+        "id": 193,
+        "name_en": "University of Kent"
+    },
+    {
+        "id": 194,
+        "name_en": "University of Essex"
+    },
+    {
+        "id": 195,
+        "name_en": "University of East Anglia (UEA)"
+    },
+    {
+        "id": 196,
+        "name_en": "University of Leicester"
+    },
+    {
+        "id": 197,
+        "name_en": "Aston University"
+    },
+    {
+        "id": 198,
+        "name_en": "University of Plymouth"
+    },
+    {
+        "id": 199,
+        "name_en": "Swansea University"
+    },
+    {
+        "id": 200,
+        "name_en": "Cardiff University"
+    },
+    {
+        "id": 201,
+        "name_en": "Queen's University Belfast"
+    },
+    {
+        "id": 202,
+        "name_en": "University of Ulster"
+    },
+    {
+        "id": 203,
+        "name_en": "Northumbria University"
+    },
+    {
+        "id": 204,
+        "name_en": "Coventry University"
+    },
+    {
+        "id": 205,
+        "name_en": "Bournemouth University"
+    },
+    {
+        "id": 206,
+        "name_en": "Nazarbayev University (NU)"
+    },
+    {
+        "id": 207,
+        "name_en": "Al-Farabi Kazakh National University (KazNU)"
+    },
+    {
+        "id": 208,
+        "name_en": "Azerbaijan State Oil and Industry University (ASOIU)"
+    },
+    {
+        "id": 209,
+        "name_en": "Tbilisi State University (TSU)"
+    },
+    {
+        "id": 210,
+        "name_en": "Yerevan State University (YSU)"
+    },
+    {
+        "id": 211,
+        "name_en": "Malmö University"
+    },
+    {
+        "id": 212,
+        "name_en": "Örebro University"
+    },
+    {
+        "id": 213,
+        "name_en": "University of Southern Denmark (SDU)"
+    },
+    {
+        "id": 214,
+        "name_en": "University of Eastern Finland (UEF)"
+    },
+    {
+        "id": 215,
+        "name_en": "University of Jyväskylä"
+    },
+    {
+        "id": 216,
+        "name_en": "University of Stavanger (UiS)"
+    },
+    {
+        "id": 217,
+        "name_en": "University of Agder (UiA)"
+    },
+    {
+        "id": 218,
+        "name_en": "Reykjavík University (RU)"
+    },
+    {
+        "id": 219,
+        "name_en": "University of Bielefeld"
+    },
+    {
+        "id": 220,
+        "name_en": "University of Göttingen (Georg-August)"
+    },
+    {
+        "id": 221,
+        "name_en": "TU Berlin (Technical University of Berlin)"
+    },
+    {
+        "id": 222,
+        "name_en": "University of Kiel (CAU)"
+    },
+    {
+        "id": 223,
+        "name_en": "Twente University (UT)"
+    },
+    {
+        "id": 224,
+        "name_en": "EMLYON Business School"
+    },
+    {
+        "id": 225,
+        "name_en": "University of Liège (ULiège)"
+    },
+    {
+        "id": 226,
+        "name_en": "University of the Basque Country (UPV\/EHU)"
+    },
+    {
+        "id": 227,
+        "name_en": "University of Genoa (UniGE)"
+    },
+    {
+        "id": 228,
+        "name_en": "University of Trento (UniTN)"
+    },
+    {
+        "id": 229,
+        "name_en": "University of Aveiro (UA)"
+    },
+    {
+        "id": 230,
+        "name_en": "Gdańsk University of Technology (PG)"
+    },
+    {
+        "id": 231,
+        "name_en": "Palacký University Olomouc (UPOL)"
+    },
+    {
+        "id": 232,
+        "name_en": "Pázmány Péter Catholic University (PPKE)"
+    },
+    {
+        "id": 233,
+        "name_en": "Technical University of Cluj-Napoca (UTCN)"
+    },
+    {
+        "id": 234,
+        "name_en": "Sofia University (SU St. Kliment Ohridski)"
+    },
+    {
+        "id": 235,
+        "name_en": "University of Ljubljana (UL)"
+    },
+    {
+        "id": 236,
+        "name_en": "Riga Technical University (RTU)"
+    },
+    {
+        "id": 237,
+        "name_en": "Kaunas University of Technology (KTU)"
+    },
+    {
+        "id": 238,
+        "name_en": "University of Neuchâtel (UNINE)"
+    },
+    {
+        "id": 239,
+        "name_en": "Swiss Federal Institute of Technology Lausanne (EPFL)"
+    },
+    {
+        "id": 240,
+        "name_en": "University of Tirana"
+    },
+    {
+        "id": 241,
+        "name_en": "Polytechnic University of Tirana"
+    },
+    {
+        "id": 242,
+        "name_en": "University of Shkodra \"Luigj Gurakuqi\""
+    },
+    {
+        "id": 243,
+        "name_en": "University of Andorra (UdA)"
+    },
+    {
+        "id": 244,
+        "name_en": "University of Vienna (Universität Wien)"
+    },
+    {
+        "id": 245,
+        "name_en": "Vienna University of Technology (TU Wien)"
+    },
+    {
+        "id": 246,
+        "name_en": "Medical University of Vienna (MedUni Wien)"
+    },
+    {
+        "id": 247,
+        "name_en": "Graz University of Technology (TU Graz)"
+    },
+    {
+        "id": 248,
+        "name_en": "University of Innsbruck"
+    },
+    {
+        "id": 249,
+        "name_en": "WU Vienna (University of Economics & Business)"
+    },
+    {
+        "id": 250,
+        "name_en": "Johannes Kepler University Linz (JKU)"
+    },
+    {
+        "id": 251,
+        "name_en": "Belarusian State University (BSU)"
+    },
+    {
+        "id": 252,
+        "name_en": "Belarusian State Technical University (BNTU)"
+    },
+    {
+        "id": 253,
+        "name_en": "KU Leuven"
+    },
+    {
+        "id": 254,
+        "name_en": "Ghent University (UGent)"
+    },
+    {
+        "id": 255,
+        "name_en": "Université Libre de Bruxelles (ULB)"
+    },
+    {
+        "id": 256,
+        "name_en": "Université Catholique de Louvain (UCLouvain)"
+    },
+    {
+        "id": 257,
+        "name_en": "Vrije Universiteit Brussel (VUB)"
+    },
+    {
+        "id": 258,
+        "name_en": "University of Antwerp (UAntwerpen)"
+    },
+    {
+        "id": 259,
+        "name_en": "University of Sarajevo"
+    },
+    {
+        "id": 260,
+        "name_en": "University of Banja Luka"
+    },
+    {
+        "id": 261,
+        "name_en": "Sofia University (SU St. Kliment Ohridski)"
+    },
+    {
+        "id": 262,
+        "name_en": "Technical University of Sofia (TU-Sofia)"
+    },
+    {
+        "id": 263,
+        "name_en": "Plovdiv University \"Paisii Hilendarski\""
+    },
+    {
+        "id": 264,
+        "name_en": "University of Zagreb"
+    },
+    {
+        "id": 265,
+        "name_en": "University of Split"
+    },
+    {
+        "id": 266,
+        "name_en": "University of Cyprus (UCY)"
+    },
+    {
+        "id": 267,
+        "name_en": "Cyprus University of Technology (CUT)"
+    },
+    {
+        "id": 268,
+        "name_en": "Charles University (UK)"
+    },
+    {
+        "id": 269,
+        "name_en": "Czech Technical University in Prague (CVUT)"
+    },
+    {
+        "id": 270,
+        "name_en": "Masaryk University (MUNI)"
+    },
+    {
+        "id": 271,
+        "name_en": "Brno University of Technology (VUT)"
+    },
+    {
+        "id": 272,
+        "name_en": "University of Copenhagen (UCPH)"
+    },
+    {
+        "id": 273,
+        "name_en": "Technical University of Denmark (DTU)"
+    },
+    {
+        "id": 274,
+        "name_en": "Aarhus University (AU)"
+    },
+    {
+        "id": 275,
+        "name_en": "Copenhagen Business School (CBS)"
+    },
+    {
+        "id": 276,
+        "name_en": "University of Tartu (UT)"
+    },
+    {
+        "id": 277,
+        "name_en": "Tallinn University of Technology (TalTech)"
+    },
+    {
+        "id": 278,
+        "name_en": "University of Helsinki"
+    },
+    {
+        "id": 279,
+        "name_en": "Aalto University"
+    },
+    {
+        "id": 280,
+        "name_en": "Tampere University"
+    },
+    {
+        "id": 281,
+        "name_en": "University of Turku (UTU)"
+    },
+    {
+        "id": 282,
+        "name_en": "University of Oulu"
+    },
+    {
+        "id": 283,
+        "name_en": "LUT University (Lappeenranta)"
+    },
+    {
+        "id": 284,
+        "name_en": "École Polytechnique (X)"
+    },
+    {
+        "id": 285,
+        "name_en": "Sciences Po Paris"
+    },
+    {
+        "id": 286,
+        "name_en": "HEC Paris"
+    },
+    {
+        "id": 287,
+        "name_en": "Sorbonne University"
+    },
+    {
+        "id": 288,
+        "name_en": "Paris-Saclay University"
+    },
+    {
+        "id": 289,
+        "name_en": "INSEAD"
+    },
+    {
+        "id": 290,
+        "name_en": "École Normale Supérieure (ENS Paris)"
+    },
+    {
+        "id": 291,
+        "name_en": "CentraleSupélec"
+    },
+    {
+        "id": 292,
+        "name_en": "ESSEC Business School"
+    },
+    {
+        "id": 293,
+        "name_en": "Université Paris Cité"
+    },
+    {
+        "id": 294,
+        "name_en": "Ludwig Maximilian University Munich (LMU)"
+    },
+    {
+        "id": 295,
+        "name_en": "Technical University of Munich (TUM)"
+    },
+    {
+        "id": 296,
+        "name_en": "Heidelberg University"
+    },
+    {
+        "id": 297,
+        "name_en": "Humboldt University of Berlin (HU Berlin)"
+    },
+    {
+        "id": 298,
+        "name_en": "Free University of Berlin (FU Berlin)"
+    },
+    {
+        "id": 299,
+        "name_en": "RWTH Aachen University"
+    },
+    {
+        "id": 300,
+        "name_en": "Karlsruhe Institute of Technology (KIT)"
+    },
+    {
+        "id": 301,
+        "name_en": "Technical University of Dresden (TU Dresden)"
+    },
+    {
+        "id": 302,
+        "name_en": "University of Hamburg"
+    },
+    {
+        "id": 303,
+        "name_en": "Goethe University Frankfurt"
+    },
+    {
+        "id": 304,
+        "name_en": "University of Mannheim"
+    },
+    {
+        "id": 305,
+        "name_en": "University of Cologne (Uni Köln)"
+    },
+    {
+        "id": 306,
+        "name_en": "University of Freiburg"
+    },
+    {
+        "id": 307,
+        "name_en": "National & Kapodistrian University of Athens (NKUA)"
+    },
+    {
+        "id": 308,
+        "name_en": "Aristotle University of Thessaloniki (AUTH)"
+    },
+    {
+        "id": 309,
+        "name_en": "Athens University of Economics and Business (AUEB)"
+    },
+    {
+        "id": 310,
+        "name_en": "National Technical University of Athens (NTUA)"
+    },
+    {
+        "id": 311,
+        "name_en": "Eötvös Loránd University (ELTE)"
+    },
+    {
+        "id": 312,
+        "name_en": "Budapest University of Technology & Economics (BME)"
+    },
+    {
+        "id": 313,
+        "name_en": "Semmelweis University"
+    },
+    {
+        "id": 314,
+        "name_en": "Corvinus University of Budapest"
+    },
+    {
+        "id": 315,
+        "name_en": "University of Vlora \"Ismail Qemali\""
+    },
+    {
+        "id": 316,
+        "name_en": "Fan S. Noli University Korça"
+    },
+    {
+        "id": 317,
+        "name_en": "WU Vienna (Vienna University of Economics & Business)"
+    },
+    {
+        "id": 318,
+        "name_en": "University of Graz (Karl-Franzens-Universität)"
+    },
+    {
+        "id": 319,
+        "name_en": "Vienna University of Natural Resources & Life Sciences (BOKU)"
+    },
+    {
+        "id": 320,
+        "name_en": "Belarusian State University of Informatics & Radioelectronics (BSUIR)"
+    },
+    {
+        "id": 321,
+        "name_en": "Grodno State University (GrSU)"
+    },
+    {
+        "id": 322,
+        "name_en": "Hasselt University (UHasselt)"
+    },
+    {
+        "id": 323,
+        "name_en": "University of Mostar"
+    },
+    {
+        "id": 324,
+        "name_en": "Medical University of Sofia"
+    },
+    {
+        "id": 325,
+        "name_en": "University of National and World Economy (UNWE)"
+    },
+    {
+        "id": 326,
+        "name_en": "University of Rijeka"
+    },
+    {
+        "id": 327,
+        "name_en": "University of Osijek (JOSIP JURAJ STROSSMAYER)"
+    },
+    {
+        "id": 328,
+        "name_en": "Frederick University"
+    },
+    {
+        "id": 329,
+        "name_en": "University of Economics Prague (VSE)"
+    },
+    {
+        "id": 330,
+        "name_en": "Aalborg University (AAU)"
+    },
+    {
+        "id": 331,
+        "name_en": "Roskilde University (RUC)"
+    },
+    {
+        "id": 332,
+        "name_en": "Tallinn University"
+    },
+    {
+        "id": 333,
+        "name_en": "EDHEC Business School"
+    },
+    {
+        "id": 334,
+        "name_en": "University of Strasbourg"
+    },
+    {
+        "id": 335,
+        "name_en": "Aix-Marseille University (AMU)"
+    },
+    {
+        "id": 336,
+        "name_en": "Universite Paris Dauphine (PSL)"
+    },
+    {
+        "id": 337,
+        "name_en": "University of Iceland"
+    },
+    {
+        "id": 338,
+        "name_en": "Trinity College Dublin (TCD)"
+    },
+    {
+        "id": 339,
+        "name_en": "University College Dublin (UCD)"
+    },
+    {
+        "id": 340,
+        "name_en": "University of Bologna (Alma Mater Studiorum)"
+    },
+    {
+        "id": 341,
+        "name_en": "Sapienza University of Rome"
+    },
+    {
+        "id": 342,
+        "name_en": "Polytechnic University of Milan (Politecnico di Milano)"
+    },
+    {
+        "id": 343,
+        "name_en": "University of Milan"
+    },
+    {
+        "id": 344,
+        "name_en": "University of Latvia"
+    },
+    {
+        "id": 345,
+        "name_en": "Vilnius University"
+    },
+    {
+        "id": 346,
+        "name_en": "University of Luxembourg"
+    },
+    {
+        "id": 347,
+        "name_en": "University of Malta"
+    },
+    {
+        "id": 348,
+        "name_en": "Moldova State University"
+    },
+    {
+        "id": 349,
+        "name_en": "International University of Monaco (IUM)"
+    },
+    {
+        "id": 350,
+        "name_en": "University of Montenegro"
+    },
+    {
+        "id": 351,
+        "name_en": "Ss. Cyril and Methodius University of Skopje"
+    },
+    {
+        "id": 352,
+        "name_en": "Jagiellonian University"
+    },
+    {
+        "id": 353,
+        "name_en": "University of Warsaw"
+    },
+    {
+        "id": 354,
+        "name_en": "Warsaw University of Technology"
+    },
+    {
+        "id": 355,
+        "name_en": "University of Bucharest"
+    },
+    {
+        "id": 356,
+        "name_en": "Babes-Bolyai University"
+    },
+    {
+        "id": 357,
+        "name_en": "University of the Republic of San Marino"
+    },
+    {
+        "id": 358,
+        "name_en": "University of Belgrade"
+    },
+    {
+        "id": 359,
+        "name_en": "Taras Shevchenko National University of Kyiv"
+    },
+    {
+        "id": 360,
+        "name_en": "Igor Sikorsky Kyiv Polytechnic Institute (KPI)"
+    },
+    {
+        "id": 361,
+        "name_en": "Kharkiv National University (KhNU)"
+    },
+    {
+        "id": 362,
+        "name_en": "Lviv Polytechnic National University"
+    },
+    {
+        "id": 363,
+        "name_en": "Pontifical Gregorian University"
+    },
+    {
+        "id": 364,
+        "name_en": "Pontifical Lateran University"
+    },
+    {
+        "id": 365,
+        "name_en": "Pontifical University of the Holy Cross (PUSC)"
+    },
+    {
+        "id": 366,
+        "name_en": "Franklin W. Olin College of Engineering"
+    },
+    {
+        "id": 367,
+        "name_en": "Gordon Institute (Tufts)"
+    },
+    {
+        "id": 368,
+        "name_en": "Thomas Jefferson School of Law"
+    },
+    {
+        "id": 369,
+        "name_en": "New England Law | Boston"
+    },
+    {
+        "id": 370,
+        "name_en": "A.T. Still University (ATSU)"
+    },
+    {
+        "id": 371,
+        "name_en": "Philadelphia College of Osteopathic Medicine (PCOM)"
+    },
+    {
+        "id": 372,
+        "name_en": "Touro College of Osteopathic Medicine"
+    },
+    {
+        "id": 373,
+        "name_en": "Massachusetts College of Pharmacy and Health Sciences (MCPHS)"
+    },
+    {
+        "id": 374,
+        "name_en": "Midwestern University"
+    },
+    {
+        "id": 375,
+        "name_en": "Baku State University (BSU)"
+    },
+    {
+        "id": 376,
+        "name_en": "Georgian Technical University (GTU)"
+    },
+    {
+        "id": 377,
+        "name_en": "National Polytechnic University of Armenia (NPUA)"
+    },
+    {
+        "id": 378,
+        "name_en": "University of Novi Sad"
+    },
+    {
+        "id": 379,
+        "name_en": "Comenius University Bratislava"
+    },
+    {
+        "id": 380,
+        "name_en": "Slovak University of Technology (STU)"
+    },
+    {
+        "id": 381,
+        "name_en": "Slovak University of Agriculture in Nitra"
+    },
+    {
+        "id": 382,
+        "name_en": "University of Maribor (UM)"
+    },
+    {
+        "id": 383,
+        "name_en": "University of Granada (UGR)"
+    },
+    {
+        "id": 384,
+        "name_en": "Stockholm University"
+    },
+    {
+        "id": 385,
+        "name_en": "Stockholm School of Economics (SSE)"
+    },
+    {
+        "id": 386,
+        "name_en": "University of St. Gallen (HSG)"
+    },
+    {
+        "id": 387,
+        "name_en": "University of Basel"
+    },
+    {
+        "id": 388,
+        "name_en": "University of Bern"
+    },
+    {
+        "id": 389,
+        "name_en": "University of Lausanne (UNIL)"
+    },
+    {
+        "id": 390,
+        "name_en": "Leiden University"
+    },
+    {
+        "id": 391,
+        "name_en": "Utrecht University"
+    },
+    {
+        "id": 392,
+        "name_en": "Erasmus University Rotterdam"
+    },
+    {
+        "id": 393,
+        "name_en": "University of Amsterdam"
+    },
+    {
+        "id": 394,
+        "name_en": "Vrije Universiteit Amsterdam"
+    },
+    {
+        "id": 395,
+        "name_en": "Wageningen University & Research"
+    },
+    {
+        "id": 396,
+        "name_en": "University of Oslo"
+    },
+    {
+        "id": 397,
+        "name_en": "University of Bergen"
+    },
+    {
+        "id": 398,
+        "name_en": "Norwegian University of Science and Technology (NTNU)"
+    },
+    {
+        "id": 399,
+        "name_en": "University of Lisbon"
+    },
+    {
+        "id": 400,
+        "name_en": "University of Porto"
+    },
+    {
+        "id": 401,
+        "name_en": "University of Coimbra"
+    },
+    {
+        "id": 402,
+        "name_en": "University of Barcelona (UB)"
+    },
+    {
+        "id": 403,
+        "name_en": "Complutense University of Madrid (UCM)"
+    },
+    {
+        "id": 404,
+        "name_en": "Polytechnic University of Madrid (UPM)"
+    },
+    {
+        "id": 405,
+        "name_en": "IE University"
+    },
+    {
+        "id": 406,
+        "name_en": "ESADE Business School"
+    },
+    {
+        "id": 407,
+        "name_en": "University of Navarra (UNAV)"
+    },
+    {
+        "id": 408,
+        "name_en": "Karolinska Institute (KI)"
+    },
+    {
+        "id": 409,
+        "name_en": "KTH Royal Institute of Technology"
+    },
+    {
+        "id": 410,
+        "name_en": "Uppsala University"
+    },
+    {
+        "id": 411,
+        "name_en": "Lund University"
+    },
+    {
+        "id": 412,
+        "name_en": "Chalmers University of Technology"
+    },
+    {
+        "id": 413,
+        "name_en": "ETH Zurich"
+    },
+    {
+        "id": 414,
+        "name_en": "EPFL (École Polytechnique Fédérale de Lausanne)"
+    },
+    {
+        "id": 415,
+        "name_en": "University of Zurich (UZH)"
+    },
+    {
+        "id": 416,
+        "name_en": "University of Geneva (UNIGE)"
+    },
+    {
+        "id": 417,
+        "name_en": "University of Oxford"
+    },
+    {
+        "id": 418,
+        "name_en": "University of Cambridge"
+    },
+    {
+        "id": 419,
+        "name_en": "Imperial College London"
+    },
+    {
+        "id": 420,
+        "name_en": "University College London (UCL)"
+    },
+    {
+        "id": 421,
+        "name_en": "London School of Economics (LSE)"
+    },
+    {
+        "id": 422,
+        "name_en": "University of Edinburgh"
+    },
+    {
+        "id": 423,
+        "name_en": "King's College London (KCL)"
+    },
+    {
+        "id": 424,
+        "name_en": "University of Manchester"
+    },
+    {
+        "id": 425,
+        "name_en": "University of Bristol"
+    },
+    {
+        "id": 426,
+        "name_en": "University of Warwick"
+    },
+    {
+        "id": 427,
+        "name_en": "University of Glasgow"
+    },
+    {
+        "id": 428,
+        "name_en": "University of Birmingham"
+    },
+    {
+        "id": 429,
+        "name_en": "University of Leeds"
+    },
+    {
+        "id": 430,
+        "name_en": "University of Nottingham"
+    },
+    {
+        "id": 431,
+        "name_en": "University of Sheffield"
+    },
+    {
+        "id": 432,
+        "name_en": "University of St Andrews"
+    },
+    {
+        "id": 433,
+        "name_en": "University of Bath"
+    },
+    {
+        "id": 434,
+        "name_en": "Durham University"
+    },
+    {
+        "id": 435,
+        "name_en": "London Business School (LBS)"
+    },
+    {
+        "id": 436,
+        "name_en": "Royal College of Art (RCA)"
+    },
+    {
+        "id": 437,
+        "name_en": "University College Cork (UCC)"
+    },
+    {
+        "id": 438,
+        "name_en": "National University of Ireland Galway (NUIG)"
+    },
+    {
+        "id": 439,
+        "name_en": "University of Limerick (UL)"
+    },
+    {
+        "id": 440,
+        "name_en": "Dublin City University (DCU)"
+    },
+    {
+        "id": 441,
+        "name_en": "Moscow State University (MGU Lomonosov)"
+    },
+    {
+        "id": 442,
+        "name_en": "Saint Petersburg State University (SPBU)"
+    },
+    {
+        "id": 443,
+        "name_en": "Bauman Moscow State Technical University (BMSTU)"
+    },
+    {
+        "id": 444,
+        "name_en": "ITMO University"
+    },
+    {
+        "id": 445,
+        "name_en": "National Research University Higher School of Economics (HSE)"
+    },
+    {
+        "id": 446,
+        "name_en": "Novosibirsk State University (NSU)"
+    },
+    {
+        "id": 447,
+        "name_en": "Middle East Technical University (METU\/ODTÜ)"
+    },
+    {
+        "id": 448,
+        "name_en": "Boğaziçi University"
+    },
+    {
+        "id": 449,
+        "name_en": "Istanbul Technical University (ITU)"
+    },
+    {
+        "id": 450,
+        "name_en": "Bilkent University"
+    },
+    {
+        "id": 451,
+        "name_en": "Koç University"
+    },
+    {
+        "id": 452,
+        "name_en": "Sabancı University"
+    },
+    {
+        "id": 453,
+        "name_en": "Hacettepe University"
+    },
+    {
+        "id": 454,
+        "name_en": "Istanbul University"
+    },
+    {
+        "id": 455,
+        "name_en": "Babeș-Bolyai University (UBB)"
+    },
+    {
+        "id": 456,
+        "name_en": "Politehnica University of Bucharest (UPB)"
+    },
+    {
+        "id": 457,
+        "name_en": "Alexandru Ioan Cuza University (UAIC)"
+    },
+    {
+        "id": 458,
+        "name_en": "University of Latvia (LU)"
+    },
+    {
+        "id": 459,
+        "name_en": "Vilnius University (VU)"
+    },
+    {
+        "id": 460,
+        "name_en": "University of Luxembourg (UL)"
+    },
+    {
+        "id": 461,
+        "name_en": "University of Iceland (HÍ)"
+    }
+]
