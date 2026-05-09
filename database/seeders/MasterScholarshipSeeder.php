@@ -38,8 +38,10 @@ class MasterScholarshipSeeder extends Seeder
                 continue;
             }
 
+            $slug = $data['slug'] ?? Str::slug($data['title']);
+
             Scholarship::updateOrCreate(
-                ['slug' => $data['slug']],
+                ['slug' => $slug],
                 [
                     'title' => $data['title'],
                     'description' => $data['description'] ?? null,
@@ -67,14 +69,22 @@ class MasterScholarshipSeeder extends Seeder
     private function getCountryId($countries, $data)
     {
         $name = $data['country_name'] ?? null;
+        if (!$name && isset($data['country_code'])) {
+            $country = Country::where('code', $data['country_code'])->first();
+            return $country ? $country->id : null;
+        }
+
         if (!$name && isset($data['country_id'])) {
-            // Some old data might have country_id as a result of previous logic, but we need fresh lookup
             return $data['country_id'];
         }
 
         if (isset($countries[$name])) {
             return $countries[$name]->id;
         }
+        
+        // Try direct lookup if not in keyed collection
+        $country = Country::where('name_en', $name)->first();
+        if ($country) return $country->id;
 
         return null;
     }
@@ -90,8 +100,15 @@ class MasterScholarshipSeeder extends Seeder
             return $degrees[$name]->id;
         }
 
+        // Try direct lookup
+        $degree = Degree::where('name', $name)->first();
+        if ($degree) return $degree->id;
+
         // Try mapping 'Undergraduate' to 'Bachelor'
-        if ($name === 'Undergraduate') return $degrees['Bachelor']->id ?? null;
+        if ($name === 'Undergraduate') {
+            $degree = Degree::where('name', 'Bachelor')->first();
+            return $degree ? $degree->id : null;
+        }
 
         return null;
     }

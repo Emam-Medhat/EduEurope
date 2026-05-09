@@ -322,7 +322,7 @@
                                 @endphp
                                 @if($imageUrl)
                                     <img
-                                        src="{{ $imageUrl }}"
+                                        src="{{ asset($imageUrl) }}"
                                         alt="{{ $sc->title }}"
                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                                         loading="lazy"

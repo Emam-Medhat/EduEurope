@@ -19,10 +19,11 @@ class TranslationHelper
             $replace = [];
         }
 
-        $locale = $locale ?: session('locale', app()->getLocale());
+        // Check URL parameter first, then session, then app locale
+        $locale = $locale ?: request()->get('locale', session('locale', app()->getLocale()));
         
         // Debug logging
-        \Log::info('TranslationHelper::translate - Key: ' . $key . ', Locale: ' . $locale . ', Session: ' . session('locale') . ', App Locale: ' . app()->getLocale());
+        \Log::info('TranslationHelper::translate - Key: ' . $key . ', Locale: ' . $locale . ', Session: ' . session('locale') . ', App Locale: ' . app()->getLocale() . ', Request Locale: ' . request()->get('locale'));
         
         // If $locale is still an array (e.g. from a call that passed an array as 2nd arg)
         if (is_array($locale)) {

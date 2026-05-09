@@ -13,17 +13,17 @@ export default {
         extend: {
             colors: {
                 primary: {
-                    DEFAULT: '#0A58CA',
-                    50: '#F0F7FF',
-                    100: '#E0EFFF',
-                    200: '#BADAFF',
-                    300: '#7CB5FF',
-                    400: '#3D8FFF',
-                    500: '#0A58CA',
-                    600: '#004BB5',
-                    700: '#003A8C',
-                    800: '#002963',
-                    900: '#00193D',
+                    DEFAULT: '#E8820C',
+                    50: '#FFF4E6',
+                    100: '#FFFBF5',
+                    200: '#FED7AA',
+                    300: '#FBBF24',
+                    400: '#FCD34D',
+                    500: '#E8820C',
+                    600: '#D4720A',
+                    700: '#B45309',
+                    800: '#92400E',
+                    900: '#78350F',
                 },
                 secondary: {
                     DEFAULT: '#6366F1',

@@ -56,20 +56,29 @@ class CountrySeeder extends Seeder
             ['name_en' => 'Singapore', 'name_ar' => 'سنغافورة', 'code' => 'SG', 'region' => 'Asia', 'tuition_currency' => 'SGD', 'is_active' => true, 'is_featured' => true, 'flag_url' => 'https://flagcdn.com/w320/sg.png'],
             ['name_en' => 'Malaysia', 'name_ar' => 'ماليزيا', 'code' => 'MY', 'region' => 'Asia', 'tuition_currency' => 'MYR', 'is_active' => true, 'is_featured' => true, 'flag_url' => 'https://flagcdn.com/w320/my.png'],
             ['name_en' => 'United States', 'name_ar' => 'الولايات المتحدة', 'code' => 'US', 'region' => 'North America', 'tuition_currency' => 'USD', 'is_active' => true, 'is_featured' => true, 'flag_url' => 'https://flagcdn.com/w320/us.png'],
-
+            ['name_en' => 'Ireland', 'name_ar' => 'أيرلندا', 'code' => 'IE', 'region' => 'Europe', 'tuition_currency' => 'EUR', 'is_active' => true, 'is_featured' => true, 'flag_url' => 'https://flagcdn.com/w320/ie.png'],
+            ['name_en' => 'Albania', 'name_ar' => 'ألبانيا', 'code' => 'AL', 'region' => 'Europe', 'tuition_currency' => 'ALL', 'is_active' => true, 'is_featured' => false, 'flag_url' => 'https://flagcdn.com/w320/al.png'],
+            ['name_en' => 'Armenia', 'name_ar' => 'أرمينيا', 'code' => 'AM', 'region' => 'Europe', 'tuition_currency' => 'AMD', 'is_active' => true, 'is_featured' => false, 'flag_url' => 'https://flagcdn.com/w320/am.png'],
+            ['name_en' => 'Georgia', 'name_ar' => 'جورجيا', 'code' => 'GE', 'region' => 'Europe', 'tuition_currency' => 'GEL', 'is_active' => true, 'is_featured' => false, 'flag_url' => 'https://flagcdn.com/w320/ge.png'],
+            ['name_en' => 'Azerbaijan', 'name_ar' => 'أذربيجان', 'code' => 'AZ', 'region' => 'Europe', 'tuition_currency' => 'AZN', 'is_active' => true, 'is_featured' => false, 'flag_url' => 'https://flagcdn.com/w320/az.png'],
+            ['name_en' => 'Moldova', 'name_ar' => 'مولدوفا', 'code' => 'MD', 'region' => 'Europe', 'tuition_currency' => 'MDL', 'is_active' => true, 'is_featured' => false, 'flag_url' => 'https://flagcdn.com/w320/md.png'],
+            ['name_en' => 'Vatican City', 'name_ar' => 'الفاتيكان', 'code' => 'VA', 'region' => 'Europe', 'tuition_currency' => 'EUR', 'is_active' => true, 'is_featured' => false, 'flag_url' => 'https://flagcdn.com/w320/va.png'],
         ];
 
         foreach ($countries as $country) {
-            Country::create([
-                'name_en' => $country['name_en'],
-                'name_ar' => $country['name_ar'],
-                'code' => $country['code'],
-                'slug' => strtolower(str_replace(' ', '-', $country['name_en'])),
-                'region' => $this->getRegion($country['code']),
-                'tuition_currency' => $this->getCurrency($country['code']),
-                'is_active' => true,
-                'is_featured' => false,
-            ]);
+            Country::updateOrCreate(
+                ['code' => $country['code']],
+                [
+                    'name_en' => $country['name_en'],
+                    'name_ar' => $country['name_ar'],
+                    'slug' => strtolower(str_replace(' ', '-', $country['name_en'])),
+                    'region' => $this->getRegion($country['code']),
+                    'tuition_currency' => $this->getCurrency($country['code']),
+                    'is_active' => true,
+                    'is_featured' => $country['is_featured'] ?? false,
+                    'flag_url' => $country['flag_url'] ?? null,
+                ]
+            );
         }
     }
 

@@ -29,7 +29,22 @@ class MasterUniversitySeeder extends Seeder
                 $country = Country::where('code', $data['country_code'])->first();
             }
             if (!$country && !empty($data['country_name'])) {
-                $country = Country::where('name_en', $data['country_name'])->first();
+                $cName = $data['country_name'];
+                // Mapping
+                $mapping = [
+                    'United States' => 'United States',
+                    'USA' => 'United States',
+                    'United Kingdom' => 'United Kingdom',
+                    'UK' => 'United Kingdom',
+                    'Republic of Ireland' => 'Ireland',
+                    'Eire' => 'Ireland',
+                    'Vatican City State (Holy See)' => 'Vatican City',
+                    'Holy See' => 'Vatican City',
+                ];
+                if (isset($mapping[$cName])) {
+                    $cName = $mapping[$cName];
+                }
+                $country = Country::where('name_en', $cName)->first();
             }
 
             if (!$country) {
@@ -37,8 +52,10 @@ class MasterUniversitySeeder extends Seeder
                 continue;
             }
 
+            $slug = $data['slug'] ?? Str::slug($data['name_en']);
+            
             University::updateOrCreate(
-                ['slug' => $data['slug']],
+                ['slug' => $slug],
                 [
                     'country_id' => $country->id,
                     'name_en' => $data['name_en'],
@@ -53,7 +70,7 @@ class MasterUniversitySeeder extends Seeder
                     'tuition_min' => $data['tuition_min'] ?? $data['tuition_in_state'] ?? null,
                     'tuition_max' => $data['tuition_max'] ?? $data['tuition_out_state'] ?? null,
                     'website_url' => $data['website_url'] ?? null,
-                    'email' => $data['email'] ?? ('info@' . $data['slug'] . '.edu'),
+                    'email' => $data['email'] ?? ('info@' . $slug . '.edu'),
                     'logo_url' => $data['logo_url'] ?? null,
                     'description' => $data['description'] ?? null,
                     'description_ar' => $data['description_ar'] ?? $data['description'] ?? null,

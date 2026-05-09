@@ -1,5 +1,6 @@
 {
     "navbar": {
+        "home": "Home",
         "countries": "Countries",
         "universities": "Universities",
         "scholarships": "Scholarships",
@@ -11,11 +12,24 @@
         "sign_in": "Sign In",
         "register": "Register",
         "english": "English",
-        "arabic": "العربية"
+        "arabic": "العربية",
+        "about": "About",
+        "contact": "Contact",
+        "language": "Language",
+        "logout": "Logout",
+        "login": "Login"
     },
     "seo": {
         "default_title": "EduEurope - Study in Europe | Scholarships & Universities",
-        "default_description": "Find scholarships and universities in Europe. Your gateway to European education with comprehensive funding opportunities and world-class institutions."
+        "default_description": "Find scholarships and universities in Europe. Your gateway to European education with comprehensive funding opportunities and world-class institutions.",
+        "home_title": "Study in Europe - Scholarships & Universities",
+        "home_description": "Find the best scholarships and universities in Europe. Comprehensive database with funding opportunities for international students.",
+        "countries_title": "European Countries - Study Destinations",
+        "countries_description": "Explore European countries for higher education. Find universities, programs, and scholarship opportunities by country.",
+        "universities_title": "Top European Universities",
+        "universities_description": "Discover leading universities across Europe. Find programs, admission requirements, and scholarship opportunities.",
+        "scholarships_title": "European Scholarships - Funding Opportunities",
+        "scholarships_description": "Browse comprehensive scholarship opportunities across European institutions. Find funding for your studies in Europe."
     },
     "footer": {
         "description": "Your trusted guide to European education.",
@@ -34,83 +48,76 @@
         "github": "GitHub"
     },
     "countries": {
-        "title": "Study in European Countries",
-        "subtitle": "Discover Your Perfect Study Destination",
-        "description": "Explore comprehensive information about European countries, their education systems, top universities, and scholarship opportunities. Find the perfect destination for your academic journey.",
+        "title": "European Countries",
+        "subtitle": "Study Destinations",
+        "description": "Discover the best countries to study in Europe. Compare education systems, costs, and opportunities.",
         "search_placeholder": "Search countries, universities, or programs...",
         "hero": {
-            "badge": "27 Countries Available",
-            "title": "Study in Europe",
-            "description": "Discover world-class education across 27 European countries with comprehensive scholarship opportunities and top-ranked universities."
+            "badge": "Study Destinations",
+            "title": "Choose Your Country",
+            "description": "Find your perfect study destination among 30+ European countries with detailed guides and insights."
         },
         "stats": {
-            "countries": "Countries",
+            "countries": "Countries Covered",
             "universities": "Top Universities",
             "scholarships": "Scholarships Available",
             "students": "International Students"
         },
         "featured_countries": "Featured Countries",
-        "all_countries": "All European Countries",
+        "all_countries": "All Countries",
         "no_results": "No countries found matching your search.",
         "no_results_description": "Try adjusting your search criteria or browse all available countries.",
+        "clear_search": "Clear Search",
+        "country": "Country",
         "capital": "Capital",
-        "hero_subtitle": "Discover world-class education systems and prestigious universities in your chosen destination.",
-        "avg_tuition": "Avg. Tuition / Year",
-        "view_universities": "View Universities",
-        "about_studying": "About Studying in :country",
-        "welcome_description": "Explore the educational landscape and opportunities in this country.",
-        "key_opportunities": "Key Opportunities",
-        "opportunities_updating": "Study opportunities are being updated for this region.",
-        "top_universities": "Top Universities",
-        "popular_fields": "Popular Fields of Study",
-        "cost_of_living": "Cost of Living",
-        "monthly_rent": "Monthly Rent",
-        "food_dining": "Food & Dining",
-        "transport": "Transportation",
-        "insurance": "Health Insurance",
-        "total_estimate": "Total Monthly Estimate",
-        "per_month": "per month",
-        "requirements": "Admission Requirements",
-        "language_requirements": "Language Requirements",
-        "language_default": "Proficiency in English or the local language is typically required (IELTS/TOEFL).",
-        "academic_requirements": "Academic Requirements",
-        "academic_default": "A recognized high school diploma or previous degree is usually necessary.",
-        "financial_requirements": "Financial Requirements",
-        "financial_default": "Proof of sufficient funds to cover living and tuition costs.",
-        "visa_info": "Visa Information",
-        "visa_default": "Non-EU students typically require a student visa for long-term stays.",
-        "country_info": "Country Quick Info",
         "currency": "Currency",
-        "language": "Main Language",
-        "study_levels": "Study Levels Available",
-        "quick_actions": "Quick Actions",
-        "apply_now": "Apply Now",
+        "language": "Language",
+        "population": "Population",
+        "area": "Area",
+        "gdp": "GDP",
+        "education_system": "Education System",
+        "average_living_cost": "Avg. Living Cost",
+        "popular_fields_title": "Popular Fields",
+        "study_destination_hub": "Study Destination Hub",
+        "explore_universities": "Explore Universities",
+        "avg_tuition": "Avg. Tuition",
+        "why_study_here": "Why Study in :country",
+        "quick_overview": "Quick Overview",
+        "top_universities": "Top Universities",
+        "requirements": "Requirements",
+        "country_info": "Country Info",
         "browse_universities": "Browse Universities",
-        "tips": "Success Tips",
-        "tip_1": "Research universities at least 12 months before applying.",
-        "tip_2": "Check specific language requirements for your chosen program.",
-        "tip_3": "Look for country-specific governmental scholarships.",
-        "fields": {
-            "engineering": "Engineering",
-            "business": "Business",
-            "medicine": "Medicine",
-            "computer_science": "Computer Science",
-            "arts": "Arts",
-            "law": "Law"
-        },
-        "levels_list": "Bachelor, Master, PhD",
-        "study_in": "Study in :country",
-        "ready_to_apply": "Ready to apply?",
-        "cta_description": "Start your journey today by browsing active programs in :country."
+        "save_country": "Save Country",
+        "why_this_country": "Why This Country",
+        "admission_requirements_title": "Admission Requirements",
+        "language_requirements_title": "Language Requirements",
+        "visa_requirements_title": "Visa Requirements",
+        "living_costs_title": "Living Costs",
+        "per_month": "/ month",
+        "academic_default": "High school diploma or equivalent with good grades",
+        "language_default": "English proficiency (IELTS 6.0+ or TOEFL 80+) or local language proficiency",
+        "visa_default": "Student visa required for non-EU students",
+        "germany": "Germany",
+        "france": "France",
+        "uk": "United Kingdom",
+        "netherlands": "Netherlands",
+        "sweden": "Sweden",
+        "italy": "Italy",
+        "spain": "Spain",
+        "belgium": "Belgium",
+        "eu_wide": "EU-Wide",
+        "explore_europe": "Explore Europe",
+        "study_by_country": "Study by Country"
     },
     "home": {
         "title": "Study in Europe",
         "subtitle": "Your Gateway to World-Class Education",
         "description": "Access the most comprehensive database of European scholarships and universities. From government grants to university-specific funding, all in one place.",
         "stats": {
-            "institutions": "Verified Institutions",
-            "scholarships": "Active Scholarships",
-            "destinations": "European Destinations",
+            "institutions": "Institutions",
+            "scholarships": "Scholarships",
+            "destinations": "Destinations",
+            "students": "Students",
             "funding": "Total Funding",
             "success_rate": "Success Rate"
         },
@@ -119,84 +126,105 @@
         "explore_countries": "Explore Countries",
         "top_universities": "Top Universities",
         "hero": {
-            "badge": "Premium Scholarships",
+            "badge": "New opportunities added daily",
             "subtitle": "Europe's Premier Education Platform",
-            "title_line1": "Your Future",
-            "title_line2": "Starts Here",
-            "description": "Access <span class=\"font-bold text-orange-600\">2,500+</span> verified universities and <span class=\"font-bold text-amber-600\">15,000+</span> active scholarships across Europe. Begin your educational journey today.",
+            "title_line1": "Find Your Dream",
+            "title_line2": "Scholarship",
+            "study_in_europe": "in Europe",
+            "description": "Access thousands of verified scholarships and university programs across Europe. Begin your educational journey today.",
             "search": {
-                "placeholder": "Search scholarships, universities, or countries..."
+                "placeholder": "Search scholarships, universities, or programs..."
             }
         },
         "search": {
-            "placeholder": "Search universities, programs, scholarships...",
-            "button": "Search"
+            "button": "Search Opportunities",
+            "all_countries": "All Countries",
+            "all_fields": "All Fields",
+            "all_levels": "All Levels",
+            "all_types": "All Funding Types"
         },
         "trust": {
-            "title": "100,000+ Students Trust Us"
+            "title": "students found their opportunity here",
+            "count": "100k+"
         },
-        "why_choose": {
-            "title": "Why Choose Us",
-            "subtitle": "Everything You Need, All In One Place",
-            "description": "We've built the most comprehensive education platform in Europe, trusted by students worldwide."
-        },
-        "features": {
-            "verified_data": {
-                "title": "Verified Data",
-                "description": "Direct API integrations with 2,500+ official university databases ensuring 100% accuracy and real-time updates."
-            },
-            "real_time_alerts": {
-                "title": "Real-time Alerts",
-                "description": "Instant notifications for scholarship openings, application deadlines, and acceptance updates."
-            },
-            "global_network": {
-                "title": "Global Network",
-                "description": "Join 100,000+ successful students across 54 countries who achieved their dream education through our platform."
-            },
-            "expert_support": {
-                "title": "Expert Support",
-                "description": "24/7 guidance from education counselors with deep expertise in European admissions."
-            }
+        "cta": {
+            "subtitle": "Join 100,000+ Success Stories",
+            "title": "Ready to Start Your",
+            "subtitle2": "Journey?",
+            "description": "Discover your perfect program, apply with confidence, and achieve your academic dreams.",
+            "get_started": "Get Started Free",
+            "watch_how": "Watch How It Works",
+            "trusted_by": "TRUSTED BY LEADING INSTITUTIONS"
         },
         "destinations": {
             "title": "Destinations",
-            "subtitle": "Study Across Europe's Finest",
-            "description": "Explore world-class education opportunities in Europe's most prestigious destinations.",
-            "explore_all": "Explore All",
-            "universities": "Universities",
-            "scholarships": "Scholarships"
+            "subtitle": "Explore Countries",
+            "description": "Discover world-class education systems and prestigious universities in your chosen destination.",
+            "explore_all": "Explore All"
         },
         "universities": {
-            "title": "Top Institutions",
-            "subtitle": "World-Class Universities",
-            "description": "Premium institutions recognized globally for academic excellence and research innovation.",
-            "ranking": "QS",
-            "explore_all": "Explore All Universities"
+            "title": "Partners",
+            "subtitle": "Top Ranked Universities",
+            "description": "Study at institutions with global prestige and world-class academic standards."
         },
-        "cta": {
-            "subtitle": "Join 100,000+ Successful Students",
-            "title": "Ready to Transform",
-            "subtitle2": "Your Future?",
-            "description": "Start your journey to Europe's finest universities. Discover your perfect program, apply with confidence, and achieve your academic dreams.",
-            "get_started": "Get Started Free",
-            "watch_how": "Watch How It Works"
-        }
+        "how_it_works": "How it Works",
+        "advanced_search": "Advanced Search",
+        "find_opportunity": "Find Your Opportunity",
+        "platform_impact": "Platform Impact",
+        "simple_process": "Simple Process",
+        "three_steps": "Three steps to your future",
+        "step1": {
+            "title": "Search Opportunities",
+            "description": "Browse through thousands of verified scholarships across Europe."
+        },
+        "step2": {
+            "title": "Check Eligibility",
+            "description": "Use our advanced filters to find the perfect match for your profile."
+        },
+        "step3": {
+            "title": "Apply Directly",
+            "description": "Get direct links to official portals and expert application guidance."
+        },
+        "why_edueurope": "Why EduEurope",
+        "why_choose": {
+            "title": "Why Choose Our Platform"
+        },
+        "verified_data": {
+            "title": "Verified Data",
+            "description": "Every scholarship and university is manually verified by our team."
+        },
+        "advanced_filtering": {
+            "title": "Advanced Filtering",
+            "description": "Find exactly what you need with our precise search tools."
+        },
+        "completely_free": {
+            "title": "Completely Free",
+            "description": "Our platform is 100% free for students worldwide."
+        },
+        "arabic_english": {
+            "title": "Arabic & English",
+            "description": "Full support for both languages to make your search easier."
+        },
+        "start_today": "Start Today",
+        "join_students": "Join 50,000+ students searching for their dream education.",
+        "find_scholarship": "Find a Scholarship",
+        "watch_how": "Watch How It Works"
     },
     "universities": {
-        "title": "Top European Universities",
-        "subtitle": "Find Your Dream University",
-        "description": "Discover prestigious universities across Europe with comprehensive information about programs, rankings, and scholarship opportunities.",
+        "title": "European Universities",
+        "subtitle": "World-Class Institutions",
+        "description": "Explore top-ranked universities across Europe. Find the perfect institution for your academic journey.",
         "search_placeholder": "Search universities, programs, or countries...",
         "hero": {
-            "badge": "20+ Top Universities",
-            "title": "European Universities",
-            "description": "Explore world-class institutions offering exceptional education and research opportunities across Europe."
+            "badge": "Top Institutions",
+            "title": "Study at Europe's Best",
+            "description": "Access 2,500+ verified universities with detailed programs, rankings, and admission requirements."
         },
         "stats": {
-            "universities": "Total Universities",
-            "countries": "Countries",
-            "programs": "Programs",
-            "students": "International Students"
+            "institutions": "Verified Institutions",
+            "programs": "Academic Programs",
+            "students": "International Students",
+            "employment_rate": "Employment Rate"
         },
         "featured_universities": "Featured Universities",
         "all_universities": "All Universities",
@@ -207,15 +235,21 @@
         "students": "Students",
         "clear_search": "Clear Search",
         "search": {
-            "placeholder": "Search by name, city, or discipline..."
+            "placeholder": "Search universities, programs, scholarships...",
+            "button": "Search"
         },
-        "filters": {
-            "all_countries": "All Countries",
-            "institution_type": "Institution Type",
-            "public_university": "Public University",
-            "private_college": "Private College",
-            "technical_institute": "Technical Institute"
-        }
+        "world_class": "World-Class Institutions",
+        "top_universities": "Top Universities",
+        "explore_verified": "Explore 2,500+ universities ranked and verified across Europe.",
+        "technical_munich": "Technical University of Munich",
+        "edinburgh": "University of Edinburgh",
+        "delft_technology": "Delft University of Technology",
+        "ecole_polytechnique": "École Polytechnique",
+        "kth_royal": "KTH Royal Institute of Technology",
+        "ku_leuven": "KU Leuven",
+        "universities": "Universities",
+        "all_universities": "All Universities",
+        "qs_ranking": "QS Ranking"
     },
     "scholarships": {
         "title": "European Scholarships",
@@ -249,10 +283,46 @@
         "bachelor": "Bachelor",
         "master": "Master",
         "phd": "PhD",
+        "postdoc": "Postdoc",
         "clear_search": "Clear Search",
-        "explore_scholarships": "Explore Scholarships"
+        "explore_scholarships": "Explore Scholarships",
+        "view_scholarships": "View Scholarships",
+        "trending": "🔥 Trending",
+        "top_pick": "⭐ Top Pick",
+        "new": "🆕 New",
+        "daad_title": "DAAD Scholarship 2025",
+        "erasmus_title": "Erasmus Mundus",
+        "france_excellence": "France Excellence",
+        "daad_research": "DAAD Research Grants for Doctoral Candidates",
+        "erasmus_mundus": "Erasmus Mundus Joint Master Degrees",
+        "holland_scholarship": "Holland Scholarship for International Students",
+        "eiffel_excellence": "Eiffel Excellence Scholarship Programme",
+        "swedish_institute": "Swedish Institute Scholarships for Global Professionals",
+        "italian_government": "Italian Government Scholarships for Foreign Students",
+        "deadline_prefix": "Deadline:",
+        "closes": "Closes",
+        "fully_funded": "Fully Funded",
+        "partial": "Partial",
+        "partial_grant": "Partial Grant",
+        "any_field": "Any Field",
+        "bachelors_masters": "Bachelor's & Master's",
+        "masters_phd": "Master's & PhD",
+        "hot_opportunities": "Hot Opportunities",
+        "daily_updates": "Handpicked opportunities updated daily. Apply before deadlines close.",
+        "tuition_only": "Tuition Only",
+        "living_allowance": "Living Allowance"
+    },
+    "explore": {
+        "more_opportunities": "Explore More Opportunities",
+        "find_your_path": "Find Your Perfect Path",
+        "discover_by_country_field": "Discover opportunities by country, field of study, or top universities",
+        "by_country": "Study by Country",
+        "popular_destinations": "Popular study destinations",
+        "by_field": "Study by Field",
+        "popular_fields": "Popular fields of study"
     },
     "auth": {
+        "get_started": "Get Started",
         "login": "Login",
         "register": "Register",
         "logout": "Logout",
@@ -281,21 +351,66 @@
         "register_button": "Create Account"
     },
     "scholarship_detail": {
+        "premium_opportunity": "Premium Opportunity",
+        "fully_funded": "Fully Funded",
+        "partially_funded": "Partially Funded",
+        "self_funded": "Self Funded",
+        "apply_now": "Apply for Scholarship",
+        "save_scholarship": "Save for Later",
+        "back_to_all_scholarships": "Back to all Scholarships",
+        "about_this_scholarship": "About this Scholarship",
+        "financial_benefits": "Financial Benefits",
+        "tuition_fees": "Tuition Fees",
+        "tuition_covered": "100% Academic fees covered",
+        "living_expenses": "Living Expenses",
+        "living_covered": "Monthly living allowance included",
+        "travel_costs": "Travel Costs",
+        "airfare_covered": "Return airfare provided",
+        "monthly_stipend": "Monthly Stipend",
+        "total_value": "Estimated Total Value",
+        "eligibility_criteria": "Eligibility Criteria",
+        "education_level": "Education Level",
+        "language_requirements": "Language Requirements",
+        "english_required": "English proficiency required",
+        "no_english_required": "No English certificate required",
+        "minimum_gpa": "Minimum GPA",
+        "or_higher": "or higher",
+        "application_process": "Application Process",
+        "step_1": "Check Eligibility",
+        "step_1_description": "Ensure you meet all academic and language requirements.",
+        "step_2": "Prepare Documents",
+        "step_2_description": "Gather transcripts, motivation letter, and references.",
+        "step_3": "Online Application",
+        "step_3_description": "Complete the form on the official university portal.",
+        "step_4": "Submit & Track",
+        "step_4_description": "Submit your application and await the decision.",
+        "key_information": "Key Information",
+        "location": "Location",
+        "duration": "Duration",
+        "deadline_countdown": "Deadline Countdown",
+        "time_remaining": "Time Remaining",
+        "application_closes": "Application Closes",
+        "apply_now_urgent": "Apply Now - Closing Soon",
+        "trust_indicators": "Trust & Verification",
+        "verified_scholarship": "Verified Opportunity",
+        "verified_description": "Manually verified by our education experts.",
+        "official_portal": "Official Portal",
+        "official_description": "Direct link to the official institution website.",
+        "application_fee": "Application Fee",
+        "no_fee_description": "This scholarship does not require an application fee.",
         "about": "About this Opportunity",
         "eligibility": "Eligibility & Documents",
         "requirements_title": "Requirements",
         "documents_required": "Documents Required",
         "application_deadline": "Application Deadline",
-        "funding_type": "Funding Type",
         "degree_level": "Degree Level",
         "country": "Country",
         "provider": "Provider",
         "scholarship_value": "Scholarship Value",
         "offered_by": "Offered by",
-        "monthly_stipend": "Monthly Stipend",
         "age_requirement": "Age Requirement",
+        "no_age_restriction": "No age restriction",
         "start_application": "Start Application",
-        "official_portal": "Official portal link. Always verify terms on the provider's website.",
         "pro_tip": "Pro Tip",
         "pro_tip_description": "Applying early increases your chances of selection. Ensure all documents are translated and certified.",
         "back_to_scholarships": "Back to Scholarships",
@@ -310,7 +425,9 @@
             "english_proficiency": "Proof of English proficiency (IELTS/TOEFL)",
             "motivation_letter": "Motivation letter (Statement of Purpose)",
             "recommendation_letters": "Letters of recommendation (usually 2)"
-        }
+        },
+        "health_insurance": "Health Insurance",
+        "health_covered": "Full medical insurance coverage"
     },
     "forms": {
         "submit": "Submit",
@@ -344,6 +461,10 @@
         "yes": "Yes",
         "no": "No",
         "international": "International",
+        "verified": "Verified",
+        "live_data": "Live Data",
+        "covered": "Covered",
+        "trusted": "Trusted",
         "edit": "Edit",
         "delete": "Delete",
         "save": "Save",
@@ -378,7 +499,24 @@
         "contact_support": "Contact Support",
         "varies": "Varies",
         "europe": "Europe",
-        "view_all": "View All"
+        "view_all": "View All",
+        "any_country": "Any Country",
+        "any_field": "Any Field",
+        "scholarships": "Scholarships"
+    },
+    "fields": {
+        "it": "IT & Computer Science",
+        "engineering": "Engineering",
+        "business": "Business & Economics",
+        "medicine": "Medicine & Health",
+        "sciences": "Sciences",
+        "field_of_study": "Field of Study",
+        "arts_humanities": "Arts & Humanities",
+        "computer_science": "Computer Science",
+        "law": "Law",
+        "arts": "Arts & Design",
+        "engineering_sciences": "Engineering & Sciences",
+        "arts_sciences_technology": "Arts, Sciences & Technology"
     },
     "dates": {
         "today": "Today",
@@ -426,7 +564,24 @@
                 "title": "Global Network",
                 "description": "Strong partnerships with leading universities and corporations worldwide."
             }
-        }
+        },
+        "annual_tuition": "Annual Tuition",
+        "per_year": "/ year",
+        "next_intake": "Next Intake",
+        "financial_aid": "Financial Aid",
+        "scholarships_available": "Scholarships available",
+        "apply_directly": "Apply Directly",
+        "official_portal": "Official Application Portal",
+        "expert_guidance": "Expert Guidance",
+        "talk_to_advisor": "Talk to Advisor",
+        "admission_matrix": "Admission Matrix",
+        "verification_in_progress": "Verification in Progress",
+        "verifying_database": "We are currently verifying the program database for this institution.",
+        "official_admission_guide": "Official Admission Guide",
+        "no_programs_listed": "No programs listed",
+        "admission_criteria_update": "Specific admission criteria are being updated. We recommend checking the official portal.",
+        "expert_guidance_desc": "Need help with your application strategy for :name?",
+        "language": "Language"
     },
     "profile": {
         "title": "My Profile",
@@ -447,5 +602,27 @@
         "browse_universities": "Browse Universities",
         "find_scholarships": "Find Scholarships",
         "compare_institutions": "Compare Institutions"
+    },
+    "cities": {
+        "munich": "Munich",
+        "edinburgh": "Edinburgh",
+        "delft": "Delft",
+        "paris": "Paris",
+        "stockholm": "Stockholm",
+        "leuven": "Leuven"
+    },
+    "months": {
+        "jan": "Jan",
+        "feb": "Feb",
+        "mar": "Mar",
+        "apr": "Apr",
+        "may": "May",
+        "jun": "Jun",
+        "jul": "Jul",
+        "aug": "Aug",
+        "sep": "Sep",
+        "oct": "Oct",
+        "nov": "Nov",
+        "dec": "Dec"
     }
 }

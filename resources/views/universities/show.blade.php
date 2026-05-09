@@ -1,14 +1,36 @@
 @extends('layouts.app')
 
-
-
 @section('content')
+<!-- {{-- Language Switcher for University Page --}}
+@if(app()->getLocale() !== 'ar' && request()->get('locale') !== 'ar')
+    <div class="bg-orange-50 border-b border-orange-200 p-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-sm text-orange-800">🇸🇦 عرض باللغة العربية</span>
+                <a href="{{ request()->fullUrlWithQuery(['locale' => 'ar']) }}" class="px-4 py-2 bg-orange-500 text-white rounded-lg text-sm font-semibold hover:bg-orange-600 transition-colors">
+                    العربية
+                </a>
+            </div>
+        </div>
+    </div>
+@elseif(app()->getLocale() === 'ar' || request()->get('locale') === 'ar')
+    <div class="bg-green-50 border-b border-green-200 p-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-sm text-green-800">🇬🇧 View in English</span>
+                <a href="{{ request()->fullUrlWithQuery(['locale' => 'en']) }}" class="px-4 py-2 bg-green-600 text-white rounded-lg text-sm font-semibold hover:bg-green-700 transition-colors">
+                    English
+                </a>
+            </div>
+        </div>
+    </div>
+@endif -->
 
-<div class="min-h-screen bg-slate-50 selection:bg-primary/10 selection:text-primary pb-32">
+<div class="min-h-screen bg-slate-50 selection:bg-primary/10 selection:text-primary pb-32 scroll-smooth" {{ app()->getLocale() == 'ar' ? 'dir="rtl"' : '' }}>
 
     <!-- Premium Detail Hero -->
 
-    <div class="relative bg-slate-950 text-white pt-12 pb-48 overflow-hidden">
+    <div class="relative bg-gradient-to-br from-orange-50 via-amber-50 to-orange-100 text-slate-900 pt-12 pb-48 overflow-hidden">
 
         <!-- Sophisticated Background Image -->
         <div class="absolute inset-0 opacity-60 scale-105">
@@ -49,7 +71,7 @@
 
             <!-- Breadcrumbs -->
 
-            <a href="/universities" class="group inline-flex items-center gap-2 text-slate-400 hover:text-white mb-12 transition-all">
+            <a href="/universities{{ app()->getLocale() == 'ar' ? '?locale=ar' : '' }}" class="group inline-flex items-center gap-2 text-slate-400 hover:text-white mb-12 transition-all">
 
                 <div class="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-primary group-hover:border-primary transition-all">
 
@@ -176,9 +198,9 @@
 
                         @click="activeTab = '{{ $tab['id'] }}'"
 
-                        class="flex items-center gap-3 px-8 py-4 rounded-[22px] text-sm font-black transition-all whitespace-nowrap group"
+                        class="flex items-center gap-3 px-8 py-4 rounded-[22px] text-sm font-slate-900 transition-all whitespace-nowrap group"
 
-                        :class="activeTab === '{{ $tab['id'] }}' ? 'bg-slate-950 text-white shadow-2xl' : 'text-slate-500 hover:bg-slate-50 hover:text-primary'"
+                        :class="activeTab === '{{ $tab['id'] }}' ? 'bg-orange-500 text-white shadow-2xl' : 'text-slate-500 hover:bg-orange-50 hover:text-orange-600'"
 
                     >
 
@@ -208,13 +230,21 @@
 
                             <i data-lucide="info" class="w-8 h-8 text-primary"></i>
 
-                            {{ __('universities_detail.institutional_profile') }}
+                            {{ \App\Helpers\TranslationHelper::translate('universities_detail.institutional_profile') }}
 
                         </h2>
 
                         <div class="prose prose-slate max-w-none text-slate-500 font-medium leading-[1.8] text-lg relative z-10">
 
-                            {!! $university->description ?? __('universities_detail.no_description') !!}
+                            @if($university->description)
+                                {!! $university->description !!}
+                            @else
+                                @if(app()->getLocale() === 'ar')
+                                    لا يوجد وصف متاح بعد.
+                                @else
+                                    No description available yet.
+                                @endif
+                            @endif
 
                         </div>
 
@@ -224,13 +254,13 @@
 
                             @foreach([
 
-                                ['label' => __('universities_detail.stats.founded'), 'val' => $university->founded_year ?? 'N/A', 'icon' => 'building-2', 'color' => 'text-blue-600 bg-blue-50'],
+                                ['label' => \App\Helpers\TranslationHelper::translate('universities_detail.stats.founded'), 'val' => $university->founded_year ?? 'N/A', 'icon' => 'building-2', 'color' => 'text-blue-600 bg-blue-50'],
 
-                                ['label' => __('universities_detail.stats.students'), 'val' => number_format($university->student_count ?? 0) ?: 'N/A', 'icon' => 'users', 'color' => 'text-emerald-600 bg-emerald-50'],
+                                ['label' => \App\Helpers\TranslationHelper::translate('universities_detail.stats.students'), 'val' => number_format($university->student_count ?? 0) ?: 'N/A', 'icon' => 'users', 'color' => 'text-emerald-600 bg-emerald-50'],
 
-                                ['label' => __('universities_detail.stats.acceptance'), 'val' => ($university->acceptance_rate ?? 'N/A') . '%', 'icon' => 'zap', 'color' => 'text-amber-600 bg-amber-50'],
+                                ['label' => \App\Helpers\TranslationHelper::translate('universities_detail.stats.acceptance'), 'val' => ($university->acceptance_rate ?? 'N/A') . '%', 'icon' => 'zap', 'color' => 'text-amber-600 bg-amber-50'],
 
-                                ['label' => __('universities_detail.stats.programs'), 'val' => $university->programs->count() ?: 'N/A', 'icon' => 'book-open', 'color' => 'text-rose-600 bg-rose-50']
+                                ['label' => \App\Helpers\TranslationHelper::translate('universities_detail.stats.programs'), 'val' => $university->programs->count() ?: 'N/A', 'icon' => 'book-open', 'color' => 'text-rose-600 bg-rose-50']
 
                             ] as $stat)
 
@@ -400,7 +430,7 @@
 
                             @foreach(json_decode($university->admission_requirements, true) as $req)
 
-                            <div class="group p-8 bg-slate-50 rounded-[32px] border border-slate-100 hover:bg-white hover:border-secondary/20 hover:shadow-lg transition-all duration-500 flex gap-6">
+                            <div class="group p-8 bg-slate-50 rounded-[32px] border border-slate-100 hover:bg-white hover:shadow-lg transition-all duration-500 hover:scale-105 hover:-translate-y-1">
 
                                 <div class="w-10 h-10 rounded-xl bg-secondary/10 flex items-center justify-center shrink-0 text-secondary group-hover:scale-110 transition-transform">
 
@@ -430,7 +460,7 @@
 
                             <p class="text-slate-500 max-w-sm mx-auto font-medium mb-12">Specific admission criteria are being updated. We recommend checking the official portal.</p>
 
-                            <a href="{{ $university->website_url }}" target="_blank" class="inline-flex items-center gap-3 px-8 py-4 bg-slate-950 text-white rounded-2xl font-black text-sm hover:bg-primary transition-all">
+                            <a href="{{ $university->website_url }}" target="_blank" class="inline-flex items-center gap-3 px-8 py-4 bg-orange-500 text-white rounded-2xl font-black text-sm hover:bg-orange-600 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:-translate-y-1 group/btn">
 
                                 Official Admission Guide
 
@@ -560,7 +590,7 @@
 
                 <!-- Helper Card -->
 
-                <div class="p-8 bg-slate-950 rounded-[40px] text-white relative overflow-hidden group">
+                <div class="p-8 bg-orange-50 rounded-[40px] text-slate-900 relative overflow-hidden group border border-orange-200">
 
                     <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent"></div>
 

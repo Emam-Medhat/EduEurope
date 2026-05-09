@@ -48,7 +48,7 @@
                         <div>
                             <label class="flex items-center gap-2 text-sm font-bold text-slate-900 mb-3">
                                 <i data-lucide="search" class="w-4 h-4 text-orange-500"></i>
-                                Search
+                                {{ \App\Helpers\TranslationHelper::translate('common.search') }}
                             </label>
                             <div class="relative">
                                 <input type="text" name="q" value="{{ request('q') }}"
@@ -62,7 +62,7 @@
                         <div>
                             <label class="flex items-center gap-2 text-sm font-bold text-slate-900 mb-3">
                                 <i data-lucide="arrow-up-down" class="w-4 h-4 text-orange-500"></i>
-                                Sort By
+                                {{ \App\Helpers\TranslationHelper::translate('common.sort') }}
                             </label>
                             <select name="sort" onchange="document.getElementById('filterForm').submit()"
                                 class="w-full pl-4 pr-10 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-700 focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 outline-none transition-all appearance-none cursor-pointer">
@@ -77,7 +77,7 @@
                         <div>
                             <label class="flex items-center gap-2 text-sm font-bold text-slate-900 mb-3">
                                 <i data-lucide="globe" class="w-4 h-4 text-orange-500"></i>
-                                Country
+                                {{ \App\Helpers\TranslationHelper::translate('scholarships.country') }}
                             </label>
                             <select name="country" onchange="document.getElementById('filterForm').submit()"
                                 class="w-full pl-4 pr-10 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-700 focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 outline-none transition-all appearance-none cursor-pointer">
@@ -194,7 +194,7 @@
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
                     <div class="flex items-center gap-3">
                         <span class="text-3xl font-black text-orange-600">{{ $universities->total() }}</span>
-                        <span class="text-slate-600 font-medium">Universities Found</span>
+                        <span class="text-slate-600 font-medium">{{ \App\Helpers\TranslationHelper::translate('universities.stats.universities') }}</span>
                         @if(request()->anyFilled(['q','country','type','tuition_min','tuition_max','field','scholarships','sort']))
                         <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 bg-orange-50 text-orange-700 rounded-full text-xs font-bold border border-orange-100">
                             <span class="w-1.5 h-1.5 bg-orange-500 rounded-full animate-pulse"></span>
@@ -344,7 +344,7 @@
                                 <div class="flex gap-3 mt-auto">
                                     <a href="/universities/{{ $uni->slug }}"
                                         class="flex-1 py-3 bg-gradient-to-r from-slate-800 to-slate-900 text-white rounded-xl font-bold text-sm hover:from-orange-600 hover:to-amber-600 transition-all text-center shadow-md flex items-center justify-center gap-2 group/btn">
-                                        <span>View Details</span>
+                                        <span>{{ \App\Helpers\TranslationHelper::translate('scholarships.view_details') }}</span>
                                         <i data-lucide="arrow-right" class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform"></i>
                                     </a>
                                     <a href="/compare?add={{ $uni->id }}"
