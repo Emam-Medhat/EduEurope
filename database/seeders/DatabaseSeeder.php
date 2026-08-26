@@ -21,6 +21,7 @@ class DatabaseSeeder extends Seeder
             LocalImagesSeeder::class,
             ScholarshipImagesSeeder::class,
             MoveImagesToStorageSeeder::class,
+            
         ]);
     }
 }

@@ -1,435 +1,415 @@
 @extends('layouts.app')
 
+@section('title', \App\Helpers\TranslationHelper::translate('scholarships.title') . ' | EduGate')
+@section('meta_description', \App\Helpers\TranslationHelper::translate('scholarships.description'))
+
 @section('content')
-<div class="min-h-screen bg-gradient-to-br from-orange-50 via-white to-amber-50">
+@php
+$isAr = app()->getLocale() === 'ar';
+$activeFilters = array_filter([
+    'q'              => request('q'),
+    'country'        => request('country'),
+    'degree'         => request('degree'),
+    'field'          => request('field'),
+    'funding_type'   => request('funding_type', request('funding')),
+    'covers_tuition' => request('covers_tuition'),
+    'covers_living'  => request('covers_living'),
+    'covers_airfare' => request('covers_airfare'),
+    'deadline'       => request('deadline'),
+]);
+$hasFilters = count($activeFilters) > 0;
+@endphp
 
-    <!-- ====== HERO ====== -->
-    <!-- ====== HERO ====== -->
-    <section class="relative min-h-[600px] flex items-center pt-24 pb-32 overflow-hidden bg-slate-900 text-white">
-        <!-- Background Image with Overlay -->
-        <div class="absolute inset-0">
-            <img src="{{ asset('images/scholarship-hero.png') }}" class="w-full h-full object-cover opacity-40 scale-105" alt="Background">
-            <div class="absolute inset-0 bg-gradient-to-br from-orange-600/40 via-slate-900/90 to-slate-900"></div>
-        </div>
-        
-        <!-- Decorative Elements -->
-        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-orange-500/10 to-transparent"></div>
-        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-orange-500/20 rounded-full blur-[120px]"></div>
+<div class="min-h-screen bg-secondary-50"
+     x-data="{
+        view: localStorage.getItem('scholarships_view') || 'grid',
+        filterOpen: false,
+        setView(v) {
+            this.view = v;
+            localStorage.setItem('scholarships_view', v);
+        }
+     }">
 
-        <div class="container mx-auto px-6 relative z-10">
-            <div class="grid lg:grid-cols-2 gap-16 items-center">
-                <div class="text-left">
-                    <!-- Hero Badge -->
-                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-md text-orange-400 rounded-full text-xs font-bold uppercase tracking-widest mb-6 border border-white/10">
-                        <span class="relative flex h-2 w-2">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2 w-2 bg-orange-500"></span>
-                        </span>
-                        {{ \App\Helpers\TranslationHelper::translate('scholarships.hero.badge') }}
-                    </div>
-                    
-                    <!-- Scholarship Title -->
-                    <h1 class="text-5xl md:text-7xl font-black mb-6 leading-[1.1]">
+    {{-- ── PAGE HEADER ── --}}
+    <div class="border-b border-secondary-200 bg-white">
+        <div class="container-app px-4 py-8 sm:px-6">
+            <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                    <h1 class="text-3xl font-black text-secondary-900">
                         {{ \App\Helpers\TranslationHelper::translate('scholarships.title') }}
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-300">
-                            2026
-                        </span>
                     </h1>
-                    
-                    <!-- Subtitle -->
-                    <p class="text-xl text-slate-300 max-w-xl leading-relaxed mb-10">
-                        {{ \App\Helpers\TranslationHelper::translate('scholarships.description') }}
+                    <p class="mt-1 text-secondary-500">
+                        <span class="font-black text-primary-600 text-xl">{{ $scholarships->total() }}</span>
+                        {{ $isAr ? ' منحة متاحة' : ' scholarships available' }}
                     </p>
-
-                    <!-- Stats in Hero -->
-                    <div class="flex flex-wrap gap-8 items-center">
-                        <div class="flex flex-col">
-                            <span class="text-3xl font-black text-white">€500M+</span>
-                            <span class="text-sm text-slate-400 uppercase tracking-wider font-bold">Total Funding</span>
-                        </div>
-                        <div class="w-px h-12 bg-white/10 hidden md:block"></div>
-                        <div class="flex flex-col">
-                            <span class="text-3xl font-black text-white">{{ App\Models\Scholarship::count() }}+</span>
-                            <span class="text-sm text-slate-400 uppercase tracking-wider font-bold">Scholarships</span>
-                        </div>
-                        <div class="w-px h-12 bg-white/10 hidden md:block"></div>
-                        <div class="flex flex-col">
-                            <span class="text-3xl font-black text-white">50+</span>
-                            <span class="text-sm text-slate-400 uppercase tracking-wider font-bold">Countries</span>
-                        </div>
-                    </div>
                 </div>
-
-                <!-- Floating Search Card -->
-                <div class="relative group">
-                    <div class="absolute -inset-1 bg-gradient-to-r from-orange-600 to-amber-600 rounded-[2.5rem] blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
-                    <div class="relative bg-white/10 backdrop-blur-2xl border border-white/20 p-8 md:p-10 rounded-[2.5rem] shadow-2xl">
-                        <h3 class="text-2xl font-bold mb-6 flex items-center gap-3">
-                            <i data-lucide="search" class="text-orange-500"></i>
-                            Quick Search
-                        </h3>
-                        <form action="{{ route('scholarships.index') }}" method="GET" class="space-y-4">
-                            <div class="relative">
-                                <input type="text" name="q" value="{{ request('q') }}" 
-                                    placeholder="Keyword, Field, or University..." 
-                                    class="w-full pl-12 pr-4 py-4 bg-white/5 border border-white/10 rounded-2xl text-white placeholder-white/40 focus:bg-white/10 focus:border-orange-500/50 focus:ring-4 focus:ring-orange-500/10 outline-none transition-all">
-                                <i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-white/40"></i>
-                            </div>
-                            <div class="grid grid-cols-2 gap-4">
-                                <select name="country" class="w-full px-4 py-4 bg-white/5 border border-white/10 rounded-2xl text-white/80 focus:bg-white/10 focus:border-orange-500/50 outline-none transition-all appearance-none cursor-pointer">
-                                    <option value="" class="text-slate-900">All Countries</option>
-                                    @foreach($countries as $c)
-                                        <option value="{{ $c }}" {{ request('country') == $c ? 'selected' : '' }} class="text-slate-900">{{ $c }}</option>
-                                    @endforeach
-                                </select>
-                                <select name="degree" class="w-full px-4 py-4 bg-white/5 border border-white/10 rounded-2xl text-white/80 focus:bg-white/10 focus:border-orange-500/50 outline-none transition-all appearance-none cursor-pointer">
-                                    <option value="" class="text-slate-900">All Degrees</option>
-                                    @foreach($degrees as $d)
-                                        <option value="{{ $d }}" {{ request('degree') == $d ? 'selected' : '' }} class="text-slate-900">{{ $d }}</option>
-                                    @endforeach
-                                </select>
-                            </div>
-                            <button type="submit" class="w-full py-4 bg-gradient-to-r from-orange-600 to-amber-600 text-white rounded-2xl font-black text-lg hover:shadow-[0_0_30px_rgba(234,88,12,0.4)] hover:-translate-y-1 transition-all flex items-center justify-center gap-3">
-                                Find Scholarships
-                                <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                            </button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ====== MAIN CONTENT (Sidebar + Grid) ====== -->
-    <div class="container mx-auto px-6 py-12 relative z-20 -mt-16">
-        <div class="flex flex-col lg:flex-row gap-10">
-
-            <!-- ====== SIDEBAR FILTERS ====== -->
-            <!-- Mobile drawer overlay -->
-            <div id="filterOverlay" class="fixed inset-0 bg-black/40 backdrop-blur-sm z-40 hidden lg:hidden" onclick="toggleMobileFilters()"></div>
-
-            <aside id="filterSidebar"
-                class="fixed inset-y-0 left-0 w-80 bg-white border-r border-slate-200 shadow-2xl transform -translate-x-full transition-transform duration-300 lg:translate-x-0 lg:static lg:w-80 lg:bg-white/90 lg:backdrop-blur-2xl lg:rounded-[2rem] lg:border lg:border-white/20 lg:shadow-2xl lg:h-fit lg:sticky lg:top-28 z-50 overflow-y-auto">
-                <div class="p-6 space-y-8">
-                    <!-- Mobile header + close -->
-                    <div class="flex items-center justify-between lg:hidden">
-                        <h3 class="text-lg font-bold text-slate-900">Filters</h3>
-                        <button onclick="toggleMobileFilters()" class="p-2 rounded-xl hover:bg-slate-100 transition">
-                            <i data-lucide="x" class="w-5 h-5 text-slate-600"></i>
+                <div class="flex items-center gap-3">
+                    {{-- View toggle --}}
+                    <div class="hidden items-center rounded-xl border border-secondary-200 bg-white p-1 sm:flex" role="group" aria-label="{{ $isAr ? 'طريقة العرض' : 'View mode' }}">
+                        <button @click="setView('grid')"
+                            :class="view === 'grid' ? 'bg-primary-600 text-white shadow-sm' : 'text-secondary-500 hover:text-secondary-700'"
+                            class="rounded-lg p-2 transition-all"
+                            :aria-pressed="view === 'grid'"
+                            aria-label="{{ $isAr ? 'عرض شبكي' : 'Grid view' }}">
+                            <i data-lucide="grid-3x3" class="h-4 w-4" aria-hidden="true"></i>
+                        </button>
+                        <button @click="setView('list')"
+                            :class="view === 'list' ? 'bg-primary-600 text-white shadow-sm' : 'text-secondary-500 hover:text-secondary-700'"
+                            class="rounded-lg p-2 transition-all"
+                            :aria-pressed="view === 'list'"
+                            aria-label="{{ $isAr ? 'عرض قائمة' : 'List view' }}">
+                            <i data-lucide="list" class="h-4 w-4" aria-hidden="true"></i>
                         </button>
                     </div>
+                    {{-- Sort --}}
+                    <form method="GET" action="{{ route('scholarships.index') }}" id="sort-form">
+                        @foreach(request()->except('sort') as $k => $v)
+                            @if(is_array($v))
+                                @foreach($v as $item)
+                                <input type="hidden" name="{{ $k }}[]" value="{{ $item }}">
+                                @endforeach
+                            @else
+                            <input type="hidden" name="{{ $k }}" value="{{ $v }}">
+                            @endif
+                        @endforeach
+                        <label for="sort-select" class="sr-only">{{ \App\Helpers\TranslationHelper::translate('common.sort') }}</label>
+                        <select id="sort-select" name="sort" onchange="this.form.submit()"
+                            class="input-field !py-2 !text-sm appearance-none pr-8 cursor-pointer">
+                            <option value="latest" {{ request('sort','latest') === 'latest' ? 'selected' : '' }}>{{ $isAr ? 'الأحدث' : 'Newest' }}</option>
+                            <option value="deadline" {{ request('sort') === 'deadline' ? 'selected' : '' }}>{{ $isAr ? 'أقرب موعد' : 'Deadline Soon' }}</option>
+                            <option value="views" {{ request('sort') === 'views' ? 'selected' : '' }}>{{ $isAr ? 'الأكثر مشاهدة' : 'Most Viewed' }}</option>
+                            <option value="saves" {{ request('sort') === 'saves' ? 'selected' : '' }}>{{ $isAr ? 'الأكثر حفظاً' : 'Most Saved' }}</option>
+                        </select>
+                    </form>
+                    {{-- Mobile filter button --}}
+                    <button @click="filterOpen = true"
+                        class="btn-secondary flex items-center gap-2 !py-2 !px-4 !text-sm lg:hidden">
+                        <i data-lucide="sliders-horizontal" class="h-4 w-4" aria-hidden="true"></i>
+                        {{ \App\Helpers\TranslationHelper::translate('common.filter') }}
+                        @if($hasFilters)
+                            <span class="flex h-5 w-5 items-center justify-center rounded-full bg-primary-600 text-[10px] font-black text-white">{{ count($activeFilters) }}</span>
+                        @endif
+                    </button>
+                </div>
+            </div>
 
-                    <form action="{{ route('scholarships.index') }}" method="GET" id="filterForm" class="space-y-8">
+            {{-- Active filter chips --}}
+            @if($hasFilters)
+            <div class="mt-4 flex flex-wrap gap-2" aria-label="{{ $isAr ? 'الفلاتر النشطة' : 'Active filters' }}">
+                @if(request('q'))
+                <a href="{{ route('scholarships.index', request()->except('q')) }}"
+                   class="badge-primary inline-flex items-center gap-1.5 cursor-pointer hover:bg-primary-100">
+                    <i data-lucide="search" class="h-3 w-3" aria-hidden="true"></i>
+                    {{ request('q') }}
+                    <i data-lucide="x" class="h-3 w-3" aria-hidden="true"></i>
+                </a>
+                @endif
+                @if(request('funding_type') || request('funding'))
+                <a href="{{ route('scholarships.index', request()->except(['funding_type','funding'])) }}"
+                   class="badge-success inline-flex items-center gap-1.5 cursor-pointer hover:bg-success-100">
+                    {{ request('funding_type', request('funding')) }}
+                    <i data-lucide="x" class="h-3 w-3" aria-hidden="true"></i>
+                </a>
+                @endif
+                @if(count($activeFilters) > 0)
+                <a href="{{ route('scholarships.index') }}" class="badge-danger inline-flex items-center gap-1.5 cursor-pointer">
+                    <i data-lucide="rotate-ccw" class="h-3 w-3" aria-hidden="true"></i>
+                    {{ $isAr ? 'مسح الكل' : 'Clear all' }}
+                </a>
+                @endif
+            </div>
+            @endif
+        </div>
+    </div>
 
-                        <!-- Search -->
-                        <div>
-                            <label class="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-3">
-                                <i data-lucide="search" class="w-4 h-4 text-indigo-600"></i>
-                                Search Scholarships
+    {{-- ── MAIN LAYOUT ── --}}
+    <div class="container-app px-4 py-8 sm:px-6">
+        <div class="flex flex-col gap-8 lg:flex-row">
+
+            {{-- ── SIDEBAR FILTER (desktop) ── --}}
+            <aside class="hidden w-72 shrink-0 lg:block" aria-label="{{ $isAr ? 'لوحة الفلاتر' : 'Filter panel' }}">
+                <div class="sticky top-24 overflow-hidden rounded-2xl border border-secondary-200 bg-white shadow-sm">
+                    <div class="border-b border-secondary-100 px-5 py-4">
+                        <div class="flex items-center justify-between">
+                            <h2 class="font-bold text-secondary-900">{{ $isAr ? 'الفلاتر' : 'Filters' }}</h2>
+                            @if($hasFilters)
+                            <a href="{{ route('scholarships.index') }}" class="text-xs font-semibold text-primary-600 hover:underline">
+                                {{ $isAr ? 'إعادة ضبط' : 'Reset' }}
+                            </a>
+                            @endif
+                        </div>
+                    </div>
+                    <form method="GET" action="{{ route('scholarships.index') }}" id="filter-form" class="divide-y divide-secondary-100">
+
+                        {{-- Search --}}
+                        <div class="px-5 py-4">
+                            <label for="filter-q" class="mb-2 block text-xs font-bold uppercase tracking-wider text-secondary-500">
+                                {{ \App\Helpers\TranslationHelper::translate('common.search') }}
                             </label>
                             <div class="relative">
-                                <input type="text" name="q" value="{{ request('q') }}"
-                                    placeholder="Scholarship name, field..."
-                                    class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-700 focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 outline-none transition-all" />
-                                <i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400"></i>
+                                <i data-lucide="search" class="absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-secondary-400" aria-hidden="true"></i>
+                                <input id="filter-q" type="text" name="q" value="{{ request('q') }}"
+                                    placeholder="{{ $isAr ? 'اسم المنحة، الجهة...' : 'Scholarship name, provider...' }}"
+                                    class="input-field !ps-9 !text-sm" />
                             </div>
                         </div>
 
-                        <!-- Sort -->
-                        <div>
-                            <label class="flex items-center gap-2 text-sm font-bold text-slate-900 mb-3">
-                                <i data-lucide="arrow-up-down" class="w-4 h-4 text-orange-500"></i>
-                                Sort By
+                        {{-- Country --}}
+                        <div class="px-5 py-4">
+                            <label for="filter-country" class="mb-2 block text-xs font-bold uppercase tracking-wider text-secondary-500">
+                                {{ \App\Helpers\TranslationHelper::translate('scholarships.country') }}
                             </label>
-                            <select name="sort" onchange="document.getElementById('filterForm').submit()"
-                                class="w-full pl-4 pr-10 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-700 focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 outline-none transition-all appearance-none cursor-pointer">
-                                <option value="latest" {{ request('sort') == 'latest' ? 'selected' : '' }}>Latest Added</option>
-                                <option value="deadline" {{ request('sort') == 'deadline' ? 'selected' : '' }}>Deadline Soon</option>
-                                <option value="funding_amount" {{ request('sort') == 'funding_amount' ? 'selected' : '' }}>Highest Value</option>
-                                <option value="popularity" {{ request('sort') == 'popularity' ? 'selected' : '' }}>Most Popular</option>
-                            </select>
-                        </div>
-
-                        <!-- Country -->
-                        <div>
-                            <label class="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-3">
-                                <i data-lucide="globe" class="w-4 h-4 text-indigo-600"></i>
-                                Country
-                            </label>
-                            <select name="country" class="w-full pl-10 pr-4 py-3 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-700 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all appearance-none cursor-pointer">
-                                <option value="">All Countries</option>
+                            <select id="filter-country" name="country"
+                                class="input-field !text-sm appearance-none cursor-pointer">
+                                <option value="">{{ $isAr ? 'جميع الدول' : 'All Countries' }}</option>
                                 @foreach($countries as $c)
-                                    <option value="{{ $c }}" {{ request('country') == $c ? 'selected' : '' }}>{{ $c }}</option>
+                                <option value="{{ $c->slug }}" {{ request('country') === $c->slug ? 'selected' : '' }}>
+                                    {{ $isAr && $c->name_ar ? $c->name_ar : $c->name_en }}
+                                </option>
                                 @endforeach
                             </select>
                         </div>
 
-                        <!-- Degree Level -->
-                        <div>
-                            <label class="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-3">
-                                <i data-lucide="graduation-cap" class="w-4 h-4 text-indigo-600"></i>
-                                Degree Level
+                        {{-- Degree --}}
+                        <div class="px-5 py-4">
+                            <label for="filter-degree" class="mb-2 block text-xs font-bold uppercase tracking-wider text-secondary-500">
+                                {{ $isAr ? 'الدرجة العلمية' : 'Degree Level' }}
                             </label>
-                            <select name="degree" class="w-full pl-10 pr-4 py-3 bg-white border border-gray-200 rounded-xl text-sm font-medium text-gray-700 focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 outline-none transition-all appearance-none cursor-pointer">
-                                <option value="">All Degrees</option>
+                            <select id="filter-degree" name="degree"
+                                class="input-field !text-sm appearance-none cursor-pointer">
+                                <option value="">{{ $isAr ? 'جميع المستويات' : 'All Levels' }}</option>
                                 @foreach($degrees as $d)
-                                    <option value="{{ $d }}" {{ request('degree') == $d ? 'selected' : '' }}>{{ $d }}</option>
+                                <option value="{{ $d->slug }}" {{ request('degree') === $d->slug ? 'selected' : '' }}>
+                                    {{ $isAr && $d->name_ar ? $d->name_ar : $d->name }}
+                                </option>
                                 @endforeach
                             </select>
                         </div>
 
-                        <!-- Funding Type -->
-                        <div>
-                            <label class="flex items-center gap-2 text-sm font-semibold text-gray-900 mb-3">
-                                <i data-lucide="banknote" class="w-4 h-4 text-indigo-600"></i>
-                                Funding Type
-                            </label>
-                            <div class="space-y-2">
-                                <label class="flex items-center gap-3 cursor-pointer hover:bg-indigo-50 p-3 rounded-xl transition-colors">
-                                    <input type="radio" name="funding" value="" {{ !request('funding') ? 'checked' : '' }} class="text-indigo-600 focus:ring-indigo-500" />
-                                    <span class="text-sm font-medium">All Types</span>
-                                </label>
-                                <label class="flex items-center gap-3 cursor-pointer hover:bg-emerald-50 p-3 rounded-xl transition-colors">
-                                    <input type="radio" name="funding" value="full" {{ request('funding') == 'full' ? 'checked' : '' }} class="text-emerald-600 focus:ring-emerald-500" />
-                                    <span class="text-sm font-medium flex items-center gap-2">
-                                        <span class="w-2 h-2 bg-emerald-500 rounded-full"></span>
-                                        Fully Funded
-                                    </span>
-                                </label>
-                                <label class="flex items-center gap-3 cursor-pointer hover:bg-amber-50 p-3 rounded-xl transition-colors">
-                                    <input type="radio" name="funding" value="partial" {{ request('funding') == 'partial' ? 'checked' : '' }} class="text-amber-600 focus:ring-amber-500" />
-                                    <span class="text-sm font-medium flex items-center gap-2">
-                                        <span class="w-2 h-2 bg-amber-500 rounded-full"></span>
-                                        Partial Funding
-                                    </span>
-                                </label>
-                            </div>
+                        {{-- Funding type --}}
+                        <div class="px-5 py-4">
+                            <fieldset>
+                                <legend class="mb-3 text-xs font-bold uppercase tracking-wider text-secondary-500">
+                                    {{ \App\Helpers\TranslationHelper::translate('scholarships.funding_type') }}
+                                </legend>
+                                <div class="space-y-2">
+                                    @foreach([
+                                        ['', $isAr ? 'الكل' : 'All Types'],
+                                        ['full', $isAr ? 'ممول بالكامل' : 'Fully Funded'],
+                                        ['partial', $isAr ? 'ممول جزئياً' : 'Partial Funding'],
+                                    ] as [$val, $label])
+                                    <label class="flex cursor-pointer items-center gap-3 rounded-xl p-2.5 hover:bg-secondary-50 transition-colors">
+                                        <input type="radio" name="funding_type" value="{{ $val }}"
+                                            {{ (request('funding_type', request('funding', '')) === $val) ? 'checked' : '' }}
+                                            class="text-primary-600 focus:ring-primary-500"
+                                            onchange="this.form.submit()">
+                                        <span class="text-sm font-semibold text-secondary-700">{{ $label }}</span>
+                                    </label>
+                                    @endforeach
+                                </div>
+                            </fieldset>
                         </div>
 
-                        <!-- Deadline Filter -->
-                        <div>
-                            <label class="flex items-center gap-2 text-sm font-bold text-slate-900 mb-3">
-                                <i data-lucide="calendar" class="w-4 h-4 text-orange-500"></i>
-                                Deadline
+                        {{-- Coverage --}}
+                        <div class="px-5 py-4">
+                            <fieldset>
+                                <legend class="mb-3 text-xs font-bold uppercase tracking-wider text-secondary-500">
+                                    {{ $isAr ? 'التغطية' : 'Coverage' }}
+                                </legend>
+                                <div class="space-y-2">
+                                    @foreach([
+                                        ['covers_tuition', $isAr ? 'رسوم دراسية' : 'Tuition Fees'],
+                                        ['covers_living', $isAr ? 'معيشة' : 'Living Allowance'],
+                                        ['covers_airfare', $isAr ? 'تذكرة طيران' : 'Airfare'],
+                                        ['covers_insurance', $isAr ? 'تأمين صحي' : 'Health Insurance'],
+                                    ] as [$name, $label])
+                                    <label class="flex cursor-pointer items-center gap-3 rounded-xl p-2.5 hover:bg-secondary-50 transition-colors">
+                                        <input type="checkbox" name="{{ $name }}" value="1"
+                                            {{ request($name) ? 'checked' : '' }}
+                                            class="rounded text-primary-600 focus:ring-primary-500"
+                                            onchange="this.form.submit()">
+                                        <span class="text-sm font-semibold text-secondary-700">{{ $label }}</span>
+                                    </label>
+                                    @endforeach
+                                </div>
+                            </fieldset>
+                        </div>
+
+                        {{-- Deadline --}}
+                        <div class="px-5 py-4">
+                            <label for="filter-deadline" class="mb-2 block text-xs font-bold uppercase tracking-wider text-secondary-500">
+                                {{ \App\Helpers\TranslationHelper::translate('scholarships.deadline') }}
                             </label>
-                            <select name="deadline" onchange="document.getElementById('filterForm').submit()"
-                                class="w-full pl-4 pr-10 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium text-slate-700 focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 outline-none transition-all appearance-none cursor-pointer">
-                                <option value="">All Deadlines</option>
-                                <option value="upcoming" {{ request('deadline') == 'upcoming' ? 'selected' : '' }}>Upcoming</option>
-                                <option value="urgent" {{ request('deadline') == 'urgent' ? 'selected' : '' }}>Urgent (≤ 30 days)</option>
-                                <option value="this_month" {{ request('deadline') == 'this_month' ? 'selected' : '' }}>This Month</option>
+                            <select id="filter-deadline" name="deadline"
+                                class="input-field !text-sm appearance-none cursor-pointer"
+                                onchange="this.form.submit()">
+                                <option value="">{{ $isAr ? 'أي وقت' : 'Any Time' }}</option>
+                                <option value="urgent" {{ request('deadline') === 'urgent' ? 'selected' : '' }}>{{ $isAr ? 'عاجل (≤ 30 يوم)' : 'Urgent (≤30 days)' }}</option>
+                                <option value="this_month" {{ request('deadline') === 'this_month' ? 'selected' : '' }}>{{ $isAr ? 'هذا الشهر' : 'This Month' }}</option>
+                                <option value="next_3_months" {{ request('deadline') === 'next_3_months' ? 'selected' : '' }}>{{ $isAr ? 'الثلاثة أشهر القادمة' : 'Next 3 Months' }}</option>
+                                <option value="upcoming" {{ request('deadline') === 'upcoming' ? 'selected' : '' }}>{{ $isAr ? 'القادمة فقط' : 'Upcoming Only' }}</option>
                             </select>
                         </div>
 
-                        <!-- Reset -->
-                        <a href="{{ route('scholarships.index') }}"
-                            class="flex items-center justify-center gap-2 w-full py-3.5 text-sm font-bold text-rose-600 bg-rose-50 border border-rose-200 rounded-xl hover:bg-rose-100 transition-all">
-                            <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-                            Reset All Filters
-                        </a>
+                        {{-- Submit --}}
+                        <div class="px-5 py-4">
+                            <button type="submit" class="btn-primary w-full">
+                                <i data-lucide="search" class="h-4 w-4" aria-hidden="true"></i>
+                                {{ $isAr ? 'تطبيق الفلاتر' : 'Apply Filters' }}
+                            </button>
+                        </div>
                     </form>
                 </div>
             </aside>
 
-            <!-- ====== CONTENT AREA ====== -->
-            <main class="flex-1 min-w-0">
-                <!-- Top Bar -->
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
-                    <div class="flex items-center gap-3">
-                        <span class="text-3xl font-black text-orange-600">{{ $scholarships->total() }}</span>
-                        <span class="text-slate-600 font-medium">Scholarships Found</span>
-                        @if(request()->anyFilled(['q','country','funding','degree','deadline','sort']))
-                        <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 bg-orange-50 text-orange-700 rounded-full text-xs font-bold border border-orange-100">
-                            <span class="w-1.5 h-1.5 bg-orange-500 rounded-full animate-pulse"></span>
-                            Filters Active
-                        </span>
-                        @endif
-                    </div>
-
-                    <div class="flex items-center gap-3">
-                        <!-- Mobile filter toggle -->
-                        <button onclick="toggleMobileFilters()"
-                            class="lg:hidden flex items-center gap-2 px-5 py-3 bg-white border border-slate-200 rounded-xl text-sm font-bold text-slate-700 shadow-sm hover:border-orange-300 transition-all">
-                            <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
-                            Filters
-                            @if(request()->anyFilled(['q','country','funding','degree','deadline']))
-                            <span class="w-2 h-2 bg-orange-500 rounded-full"></span>
-                            @endif
-                        </button>
-
-                        <!-- Quick sort (mobile) -->
-                        <select name="sort" form="filterForm"
-                            onchange="document.getElementById('filterForm').submit()"
-                            class="lg:hidden py-3 px-4 bg-white border border-slate-200 rounded-xl text-sm font-bold text-slate-700 focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 outline-none appearance-none">
-                            <option value="latest" {{ request('sort') == 'latest' ? 'selected' : '' }}>Latest</option>
-                            <option value="deadline" {{ request('sort') == 'deadline' ? 'selected' : '' }}>Deadline</option>
-                            <option value="funding_amount" {{ request('sort') == 'funding_amount' ? 'selected' : '' }}>Value</option>
-                        </select>
-                    </div>
-                </div>
-
-                <!-- Active Filter Chips -->
-                @php
-                $activeFilters = [];
-                if(request('q')) $activeFilters[] = ['key'=>'q','label'=>'Search: '.request('q')];
-                if(request('country')) $activeFilters[] = ['key'=>'country','label'=>request('country')];
-                if(request('degree')) $activeFilters[] = ['key'=>'degree','label'=>request('degree')];
-                if(request('funding')) $activeFilters[] = ['key'=>'funding','label'=>ucfirst(request('funding')).' Funding'];
-                if(request('deadline')) $activeFilters[] = ['key'=>'deadline','label'=>ucfirst(str_replace('_',' ',request('deadline')))];
-                @endphp
-                @if(count($activeFilters))
-                <div class="flex flex-wrap gap-2 mb-6">
-                    @foreach($activeFilters as $filter)
-                    <a href="{{ route('scholarships.index', request()->except($filter['key'])) }}"
-                        class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-orange-50 text-orange-700 rounded-lg text-xs font-bold border border-orange-100 hover:bg-orange-100 transition-all">
-                        {{ $filter['label'] }}
-                        <i data-lucide="x" class="w-3 h-3"></i>
-                    </a>
-                    @endforeach
-                </div>
-                @endif
+            {{-- ── RESULTS ── --}}
+            <main id="main-results" class="flex-1 min-w-0" aria-live="polite">
 
                 @if($scholarships->count() > 0)
-                    <!-- Skeleton -->
-                    <div id="skeletonGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mx-8 mb-16">
-                        @for($i = 0; $i < min(6, $scholarships->count()); $i++)
-                        <div class="bg-white rounded-3xl border border-slate-100 shadow-lg overflow-hidden">
-                            <div class="h-48 bg-slate-200 shimmer"></div>
-                            <div class="p-6 space-y-4">
-                                <div class="h-5 bg-slate-200 rounded-lg shimmer w-3/4"></div>
-                                <div class="h-4 bg-slate-200 rounded-lg shimmer w-1/2"></div>
-                                <div class="grid grid-cols-2 gap-3">
-                                    <div class="h-12 bg-slate-100 rounded-xl shimmer"></div>
-                                    <div class="h-12 bg-slate-100 rounded-xl shimmer"></div>
-                                </div>
-                            </div>
-                        </div>
-                        @endfor
-                    </div>
-
-                    <!-- Real Grid -->
-                    <div id="realGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mx-8" style="opacity: 0.3;">
-                        @foreach($scholarships as $sc)
-                        <article class="group bg-white rounded-3xl border border-slate-100 hover:border-orange-200 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 overflow-hidden flex flex-col">
-                            <!-- Image Header -->
-                            <div class="relative h-48 overflow-hidden bg-slate-100">
-                                @php
-                                    $imageUrl = null;
-                                    if($sc->image_url) $imageUrl = $sc->image_url;
-                                    elseif($sc->image) $imageUrl = $sc->image;
-                                    elseif($sc->banner_image) $imageUrl = $sc->banner_image;
-                                    elseif($sc->featured_image) $imageUrl = $sc->featured_image;
-                                @endphp
-                                @if($imageUrl)
-                                    <img
-                                        src="{{ asset($imageUrl) }}"
-                                        alt="{{ $sc->title }}"
-                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                                        loading="lazy"
-                                        onerror="this.parentElement.innerHTML='<div class=\\'w-full h-full bg-gradient-to-br from-indigo-100 to-blue-50 flex items-center justify-center\\'><i data-lucide=\\'graduation-cap\\' class=\\'w-12 h-12 text-indigo-300\\'></i></div>'"
-                                        onload="hideSkeleton()"
-                                    />
-                                @else
-                                    <div class="w-full h-full bg-gradient-to-br from-indigo-100 to-blue-50 flex items-center justify-center">
-                                        <i data-lucide="graduation-cap" class="w-12 h-12 text-indigo-300"></i>
-                                    </div>
-                                @endif
-                                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-slate-900/10 to-transparent"></div>
-
-                                <!-- Funding Badge -->
-                                <div class="absolute top-4 left-4">
-                                    @php
-                                        $badgeClass = match($sc->funding_type) {
-                                            'full' => 'from-emerald-500 to-teal-500',
-                                            'partial' => 'from-orange-500 to-amber-500',
-                                            default => 'from-slate-500 to-slate-600'
-                                        };
-                                    @endphp
-                                    <span class="inline-flex items-center gap-1 px-3 py-1.5 bg-gradient-to-r {{ $badgeClass }} text-white rounded-lg text-xs font-bold shadow-lg">
-                                        <i data-lucide="banknote" class="w-3 h-3"></i>
-                                        {{ ucfirst($sc->funding_type) }} Funded
-                                    </span>
-                                </div>
-
-                                <!-- Urgent Badge -->
-                                @if($sc->deadline && \Carbon\Carbon::parse($sc->deadline)->diffInDays(now()) <= 30)
-                                <div class="absolute top-4 right-4">
-                                    <span class="inline-flex items-center gap-1 px-3 py-1.5 bg-rose-500 text-white rounded-lg text-xs font-bold shadow-lg animate-pulse">
-                                        <i data-lucide="clock" class="w-3 h-3"></i>
-                                        Urgent
-                                    </span>
-                                </div>
-                                @endif
-                            </div>
-
-                            <!-- Body -->
-                            <div class="p-6 flex flex-col flex-1">
-                                <!-- Title -->
-                                <a href="{{ route('scholarships.show', $sc->slug) }}" class="block mb-2">
-                                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-orange-600 transition-colors leading-snug line-clamp-2">
-                                        {{ app()->getLocale() == 'ar' && $sc->title_ar ? $sc->title_ar : $sc->title }}
-                                    </h3>
-                                </a>
-
-                                <!-- Provider -->
-                                <div class="flex items-center gap-2 text-sm text-slate-500 mb-4">
-                                    <i data-lucide="building-2" class="w-4 h-4 text-orange-400"></i>
-                                    <span class="line-clamp-1">{{ $sc->provider_name ?: ($sc->university->name_en ?? 'Organization') }}</span>
-                                </div>
-
-                                <!-- Stats Hub -->
-                                <div class="grid grid-cols-2 gap-3 mb-5">
-                                    <div class="p-3 bg-slate-50 rounded-xl text-center group-hover:bg-orange-50 transition-colors border border-slate-100">
-                                        <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Country</div>
-                                        <div class="text-sm font-bold text-slate-900 line-clamp-1">
-                                            {{ app()->getLocale() == 'ar' && $sc->country->name_ar ? $sc->country->name_ar : ($sc->country->name_en ?? 'Europe') }}
-                                        </div>
-                                    </div>
-                                    <div class="p-3 bg-slate-50 rounded-xl text-center group-hover:bg-amber-50 transition-colors border border-slate-100">
-                                        <div class="text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Value</div>
-                                        <div class="text-sm font-bold text-slate-900">{{ $sc->total_value ? '€'.number_format($sc->total_value) : 'Varies' }}</div>
+                    {{-- Grid view --}}
+                    <div x-show="view === 'grid'"
+                         class="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                        @foreach($scholarships as $i => $sc)
+                        @php
+                            $scTitle = $isAr && $sc->title_ar ? $sc->title_ar : $sc->title;
+                            $deadline = $sc->application_deadline;
+                            $daysLeft = $deadline ? now()->diffInDays(\Carbon\Carbon::parse($deadline), false) : null;
+                            $isUrgent = $daysLeft !== null && $daysLeft >= 0 && $daysLeft < 30;
+                            $isExpired = $daysLeft !== null && $daysLeft < 0;
+                            $fundingVariant = match(strtolower($sc->funding_type ?? 'partial')) {
+                                'full', 'fully_funded' => 'success',
+                                'partial' => 'warning',
+                                default => 'neutral',
+                            };
+                            $image = $sc->image_url ?: ($sc->university->cover_image ?? 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&h=400&fit=crop');
+                        @endphp
+                        <article class="card-interactive stagger-{{ ($i % 6) + 1 }} animate-fade-in-up group relative flex flex-col overflow-hidden"
+                                 aria-label="{{ $scTitle }}">
+                            <a href="{{ route('scholarships.show', $sc->slug) }}" class="block">
+                                <div class="relative aspect-[16/10] overflow-hidden">
+                                    <img src="{{ $image }}" alt="{{ $scTitle }}"
+                                         class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                         loading="lazy" decoding="async">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-secondary-900/60 via-transparent to-transparent"></div>
+                                    <div class="absolute start-3 top-3 flex flex-wrap gap-2">
+                                        <x-badge :variant="$fundingVariant">{{ ucfirst(str_replace('_', ' ', $sc->funding_type ?? 'partial')) }}</x-badge>
+                                        @if($isUrgent)
+                                        <x-badge variant="danger" icon="clock">{{ $isAr ? 'ينتهي قريباً' : 'Closing soon' }}</x-badge>
+                                        @elseif($isExpired)
+                                        <x-badge variant="danger">{{ $isAr ? 'منتهي' : 'Expired' }}</x-badge>
+                                        @endif
                                     </div>
                                 </div>
-
-                                <!-- Actions -->
-                                <div class="flex gap-3 mt-auto">
-                                    <a href="{{ route('scholarships.show', $sc->slug) }}"
-                                        class="flex-1 py-3 bg-gradient-to-r from-slate-800 to-slate-900 text-white rounded-xl font-bold text-sm hover:from-orange-600 hover:to-amber-600 transition-all text-center shadow-md flex items-center justify-center gap-2 group/btn">
-                                        <span>View Details</span>
-                                        <i data-lucide="arrow-right" class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform"></i>
-                                    </a>
-                                    @if($sc->application_link)
-                                    <a href="{{ $sc->application_link }}" target="_blank"
-                                        class="px-4 py-3 bg-slate-50 text-slate-600 rounded-xl hover:bg-orange-50 hover:text-orange-600 transition-all flex items-center justify-center border border-slate-200"
-                                        title="External Link">
-                                        <i data-lucide="external-link" class="w-5 h-5"></i>
-                                    </a>
+                                <div class="flex flex-1 flex-col space-y-3 p-5">
+                                    <div>
+                                        <h3 class="line-clamp-2 text-base font-bold text-secondary-900 transition-colors group-hover:text-primary-600">{{ $scTitle }}</h3>
+                                        <p class="mt-1 text-sm text-secondary-500">{{ $sc->provider_name ?? $sc->university?->name_en ?? '—' }}</p>
+                                    </div>
+                                    <div class="flex flex-wrap gap-1.5">
+                                        @if($sc->covers_tuition) <span class="badge-neutral">{{ $isAr ? 'رسوم' : 'Tuition' }}</span> @endif
+                                        @if($sc->covers_living) <span class="badge-neutral">{{ $isAr ? 'معيشة' : 'Living' }}</span> @endif
+                                        @if($sc->covers_airfare) <span class="badge-neutral">{{ $isAr ? 'طيران' : 'Airfare' }}</span> @endif
+                                        @if($sc->covers_health_insurance) <span class="badge-neutral">{{ $isAr ? 'تأمين' : 'Insurance' }}</span> @endif
+                                    </div>
+                                    @if($deadline)
+                                    <div class="flex items-center gap-2 text-xs font-medium {{ $isUrgent ? 'text-danger-600' : ($isExpired ? 'text-secondary-400 line-through' : 'text-secondary-500') }}">
+                                        <i data-lucide="calendar" class="h-3.5 w-3.5" aria-hidden="true"></i>
+                                        <span>{{ \Carbon\Carbon::parse($deadline)->format('M d, Y') }}</span>
+                                        @if($daysLeft !== null && $daysLeft >= 0)
+                                        <span>· {{ (int) $daysLeft }} {{ $isAr ? 'يوم' : 'days left' }}</span>
+                                        @endif
+                                    </div>
                                     @endif
                                 </div>
-                            </div>
+                            </a>
+                            @auth
+                            <button type="button"
+                                x-data="{ saved: {{ auth()->user()->hasSavedScholarship($sc->id) ? 'true' : 'false' }}, loading: false }"
+                                @click.prevent="
+                                    loading = true;
+                                    const was = saved;
+                                    saved = !saved;
+                                    $el.querySelector('i').classList.add('animate-bookmark-pop');
+                                    fetch('{{ route('dashboard.scholarships.toggle-save', $sc->id) }}', {
+                                        method: 'POST',
+                                        headers: { 'X-CSRF-TOKEN': document.querySelector('meta[name=csrf-token]').content, 'Accept': 'application/json' }
+                                    }).then(r => r.json()).then(d => {
+                                        saved = d.saved ?? saved;
+                                        $store.toast.show(saved ? '{{ $isAr ? 'تم الحفظ' : 'Saved!' }}' : '{{ $isAr ? 'تم الإلغاء' : 'Removed' }}');
+                                    }).catch(() => { saved = was; $store.toast.show('{{ $isAr ? 'حدث خطأ' : 'Error occurred' }}', 'error'); })
+                                    .finally(() => { loading = false; });
+                                "
+                                :disabled="loading"
+                                :aria-label="saved ? '{{ $isAr ? 'إلغاء الحفظ' : 'Unsave' }}' : '{{ $isAr ? 'حفظ المنحة' : 'Save scholarship' }}'"
+                                class="absolute end-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-xl bg-white/90 shadow-md backdrop-blur transition hover:bg-white">
+                                <i data-lucide="bookmark" class="h-4 w-4 transition-colors"
+                                   :class="saved ? 'fill-primary-600 text-primary-600' : 'text-secondary-400'" aria-hidden="true"></i>
+                            </button>
+                            @endauth
                         </article>
                         @endforeach
                     </div>
 
-                    <!-- Pagination -->
-                    <div class="flex justify-center">
-                        {{ $scholarships->links() }}
+                    {{-- List view --}}
+                    <div x-show="view === 'list'" x-cloak class="space-y-4">
+                        @foreach($scholarships as $sc)
+                        @php
+                            $scTitle = $isAr && $sc->title_ar ? $sc->title_ar : $sc->title;
+                            $deadline = $sc->application_deadline;
+                            $daysLeft = $deadline ? now()->diffInDays(\Carbon\Carbon::parse($deadline), false) : null;
+                            $isUrgent = $daysLeft !== null && $daysLeft >= 0 && $daysLeft < 30;
+                        @endphp
+                        <article class="card group flex items-center gap-5 p-5 hover:-translate-y-1 hover:shadow-lg" aria-label="{{ $scTitle }}">
+                            <div class="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-secondary-100 text-primary-600">
+                                <i data-lucide="award" class="h-8 w-8" aria-hidden="true"></i>
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <a href="{{ route('scholarships.show', $sc->slug) }}">
+                                    <h3 class="font-bold text-secondary-900 group-hover:text-primary-600 truncate">{{ $scTitle }}</h3>
+                                </a>
+                                <p class="text-sm text-secondary-500">{{ $sc->provider_name ?? $sc->university?->name_en ?? '—' }}</p>
+                            </div>
+                            @if($sc->funding_type === 'full')
+                            <x-badge variant="success">{{ $isAr ? 'كاملة' : 'Full' }}</x-badge>
+                            @else
+                            <x-badge variant="warning">{{ $isAr ? 'جزئية' : 'Partial' }}</x-badge>
+                            @endif
+                            @if($deadline)
+                            <div class="hidden text-xs font-medium text-secondary-500 sm:block {{ $isUrgent ? 'text-danger-600 font-bold' : '' }}">
+                                {{ \Carbon\Carbon::parse($deadline)->format('M d, Y') }}
+                            </div>
+                            @endif
+                            <a href="{{ route('scholarships.show', $sc->slug) }}" class="btn-primary !px-4 !py-2 !text-sm shrink-0">
+                                {{ $isAr ? 'تفاصيل' : 'Details' }}
+                            </a>
+                        </article>
+                        @endforeach
                     </div>
+
+                    {{-- Pagination --}}
+                    <div class="mt-10 flex justify-center">
+                        {{ $scholarships->withQueryString()->links() }}
+                    </div>
+
                 @else
-                    <!-- Empty State -->
-                    <div class="py-24 text-center bg-white rounded-[40px] border-2 border-dashed border-slate-200 shadow-sm">
-                        <div class="w-24 h-24 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-6 shadow-inner border border-slate-100">
-                            <i data-lucide="search-x" class="w-10 h-10 text-slate-300"></i>
+                    {{-- Empty state --}}
+                    <div class="flex flex-col items-center justify-center py-24 text-center">
+                        <div class="mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-secondary-100">
+                            <i data-lucide="search-x" class="h-10 w-10 text-secondary-300" aria-hidden="true"></i>
                         </div>
-                        <h3 class="text-2xl font-bold text-slate-900 mb-3">No Scholarships Found</h3>
-                        <p class="text-slate-500 max-w-md mx-auto mb-8 leading-relaxed">
-                            We couldn't find any opportunities matching your filters. Try widening your search or clearing some filters.
+                        <h3 class="mb-3 text-2xl font-black text-secondary-900">
+                            {{ \App\Helpers\TranslationHelper::translate('scholarships.no_results') }}
+                        </h3>
+                        <p class="mb-8 max-w-md text-secondary-500">
+                            {{ \App\Helpers\TranslationHelper::translate('scholarships.no_results_description') }}
                         </p>
-                        <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                            <a href="{{ route('scholarships.index') }}"
-                                class="px-8 py-3.5 bg-gradient-to-r from-orange-600 to-amber-600 text-white rounded-2xl font-bold text-sm shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all inline-flex items-center justify-center gap-2">
-                                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-                                Clear All Filters
+                        <div class="flex flex-col items-center gap-3 sm:flex-row">
+                            <a href="{{ route('scholarships.index') }}" class="btn-primary">
+                                <i data-lucide="rotate-ccw" class="h-4 w-4" aria-hidden="true"></i>
+                                {{ $isAr ? 'إعادة ضبط الفلاتر' : 'Reset filters' }}
+                            </a>
+                            <a href="{{ route('search') }}" class="btn-secondary">
+                                {{ $isAr ? 'البحث المتقدم' : 'Advanced search' }}
                             </a>
                         </div>
                     </div>
@@ -437,120 +417,74 @@
             </main>
         </div>
     </div>
+
+    {{-- ── MOBILE BOTTOM SHEET FILTER ── --}}
+    <div x-show="filterOpen" x-cloak
+         class="fixed inset-0 z-[80] lg:hidden"
+         role="dialog" aria-modal="true"
+         aria-label="{{ $isAr ? 'الفلاتر' : 'Filters' }}">
+        <div class="absolute inset-0 bg-secondary-900/60 backdrop-blur-sm" @click="filterOpen = false" aria-hidden="true"></div>
+        <div x-show="filterOpen"
+             x-transition:enter="transition ease-out duration-300"
+             x-transition:enter-start="translate-y-full"
+             x-transition:enter-end="translate-y-0"
+             x-transition:leave="transition ease-in duration-200"
+             x-transition:leave-start="translate-y-0"
+             x-transition:leave-end="translate-y-full"
+             class="absolute inset-x-0 bottom-0 max-h-[85vh] overflow-y-auto rounded-t-3xl bg-white shadow-2xl">
+            <div class="flex items-center justify-between border-b border-secondary-100 px-5 py-4">
+                <h2 class="font-bold text-secondary-900">{{ $isAr ? 'الفلاتر' : 'Filters' }}</h2>
+                <button @click="filterOpen = false" class="btn-ghost !p-2" aria-label="{{ $isAr ? 'إغلاق' : 'Close' }}">
+                    <i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="p-5">
+                <form method="GET" action="{{ route('scholarships.index') }}">
+                    <div class="space-y-5">
+                        <div>
+                            <label for="m-filter-q" class="mb-2 block text-xs font-bold uppercase tracking-wider text-secondary-500">{{ $isAr ? 'بحث' : 'Search' }}</label>
+                            <input id="m-filter-q" type="text" name="q" value="{{ request('q') }}" class="input-field !text-sm" placeholder="{{ $isAr ? 'اسم المنحة...' : 'Scholarship name...' }}">
+                        </div>
+                        <div>
+                            <label for="m-filter-country" class="mb-2 block text-xs font-bold uppercase tracking-wider text-secondary-500">{{ $isAr ? 'الدولة' : 'Country' }}</label>
+                            <select id="m-filter-country" name="country" class="input-field !text-sm appearance-none cursor-pointer">
+                                <option value="">{{ $isAr ? 'جميع الدول' : 'All Countries' }}</option>
+                                @foreach($countries as $c)
+                                <option value="{{ $c->slug }}" {{ request('country') === $c->slug ? 'selected' : '' }}>
+                                    {{ $isAr && $c->name_ar ? $c->name_ar : $c->name_en }}
+                                </option>
+                                @endforeach
+                            </select>
+                        </div>
+                        <div>
+                            <label for="m-filter-funding" class="mb-2 block text-xs font-bold uppercase tracking-wider text-secondary-500">{{ $isAr ? 'نوع التمويل' : 'Funding Type' }}</label>
+                            <select id="m-filter-funding" name="funding_type" class="input-field !text-sm appearance-none cursor-pointer">
+                                <option value="">{{ $isAr ? 'الكل' : 'All Types' }}</option>
+                                <option value="full" {{ request('funding_type') === 'full' ? 'selected' : '' }}>{{ $isAr ? 'ممول بالكامل' : 'Fully Funded' }}</option>
+                                <option value="partial" {{ request('funding_type') === 'partial' ? 'selected' : '' }}>{{ $isAr ? 'جزئي' : 'Partial' }}</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="mt-6 flex gap-3">
+                        <button type="submit" class="btn-primary flex-1">{{ $isAr ? 'تطبيق' : 'Apply' }}</button>
+                        <a href="{{ route('scholarships.index') }}" class="btn-secondary flex-1 text-center">{{ $isAr ? 'إعادة ضبط' : 'Reset' }}</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    {{-- Mobile sticky filter FAB --}}
+    <div class="fixed bottom-20 end-4 z-[70] lg:hidden" x-show="!filterOpen">
+        <button @click="filterOpen = true"
+            class="flex items-center gap-2 rounded-full bg-primary-600 px-5 py-3 font-bold text-white shadow-xl shadow-primary-600/30 active:scale-95 transition-transform"
+            aria-label="{{ $isAr ? 'فتح الفلاتر' : 'Open filters' }}">
+            <i data-lucide="sliders-horizontal" class="h-4 w-4" aria-hidden="true"></i>
+            <span class="text-sm">{{ $isAr ? 'فلتر' : 'Filter' }}</span>
+            @if($hasFilters)
+            <span class="flex h-5 w-5 items-center justify-center rounded-full bg-white text-[10px] font-black text-primary-600">{{ count($activeFilters) }}</span>
+            @endif
+        </button>
+    </div>
 </div>
-
-<!-- ====== STYLES ====== -->
-<style>
-    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
-
-    /* Skeleton shimmer */
-    .shimmer {
-        background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
-        background-size: 200% 100%;
-        animation: shimmer 1.5s infinite;
-    }
-    @keyframes shimmer {
-        0% { background-position: 200% 0; }
-        100% { background-position: -200% 0; }
-    }
-
-    /* Custom scrollbar for sidebar */
-    #filterSidebar::-webkit-scrollbar {
-        width: 6px;
-    }
-    #filterSidebar::-webkit-scrollbar-track {
-        background: transparent;
-    }
-    #filterSidebar::-webkit-scrollbar-thumb {
-        background-color: #cbd5e1;
-        border-radius: 20px;
-    }
-
-    /* Pagination styling override */
-    .pagination {
-        display: flex;
-        gap: 0.5rem;
-    }
-    .pagination li a, .pagination li span {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 2.5rem;
-        height: 2.5rem;
-        border-radius: 0.75rem;
-        font-weight: 700;
-        font-size: 0.875rem;
-    }
-    .pagination li a {
-        background: white;
-        border: 1px solid #e2e8f0;
-        color: #475569;
-    }
-    .pagination li a:hover {
-        background: #fff7ed;
-        border-color: #fdba74;
-        color: #ea580c;
-    }
-    .pagination li.active span {
-        background: linear-gradient(to right, #ea580c, #d97706);
-        color: white;
-        border: none;
-    }
-    .pagination li.disabled span {
-        color: #cbd5e1;
-        background: #f8fafc;
-    }
-</style>
-
-<!-- ====== SCRIPTS ====== -->
-<script>
-    // Mobile sidebar toggle
-    function toggleMobileFilters() {
-        const sidebar = document.getElementById('filterSidebar');
-        const overlay = document.getElementById('filterOverlay');
-        const isOpen = !sidebar.classList.contains('-translate-x-full');
-
-        if (isOpen) {
-            sidebar.classList.add('-translate-x-full');
-            overlay.classList.add('hidden');
-            document.body.style.overflow = '';
-        } else {
-            sidebar.classList.remove('-translate-x-full');
-            overlay.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-        }
-    }
-
-    // Skeleton hide
-    let loadedImages = 0;
-    function hideSkeleton() {
-        loadedImages++;
-        const skeleton = document.getElementById('skeletonGrid');
-        const realGrid = document.getElementById('realGrid');
-        const totalCards = realGrid.querySelectorAll('article').length;
-
-        if (loadedImages >= Math.min(totalCards, 3)) {
-            if (skeleton) skeleton.style.display = 'none';
-            if (realGrid) realGrid.style.opacity = '1';
-        }
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        // Initially dim real grid
-        const realGrid = document.getElementById('realGrid');
-        if (realGrid) realGrid.style.opacity = '0.3';
-        // Auto-hide skeleton after 1.5s max
-        setTimeout(function() {
-            const skeleton = document.getElementById('skeletonGrid');
-            if (skeleton) skeleton.style.display = 'none';
-            if (realGrid) realGrid.style.opacity = '1';
-        }, 1200);
-
-        // Initialize Lucide icons
-        if (typeof lucide !== 'undefined') {
-            lucide.createIcons();
-        }
-    });
-</script>
 @endsection
-

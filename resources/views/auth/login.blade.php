@@ -17,6 +17,14 @@
     </div>
 
     <div class="bg-white/80 backdrop-blur-xl p-10 rounded-3xl border border-gray-100 shadow-2xl">
+
+      @if(session('success'))
+        <div class="mb-6 p-4 bg-green-50 border border-green-200 rounded-2xl flex items-center gap-3 text-green-700">
+          <i data-lucide="check-circle" class="w-5 h-5 flex-shrink-0"></i>
+          <span class="text-sm font-medium">{{ session('success') }}</span>
+        </div>
+      @endif
+
       <form method="POST" action="/login">
         @csrf
         

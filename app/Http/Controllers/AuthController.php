@@ -42,15 +42,13 @@ class AuthController extends Controller
             'password' => ['required', 'string', 'min:8', 'confirmed'],
         ]);
 
-        $user = \App\Models\User::create([
+        \App\Models\User::create([
             'name' => $validated['name'],
             'email' => $validated['email'],
             'password' => bcrypt($validated['password']),
         ]);
 
-        Auth::login($user);
-
-        return redirect('/scholarships');
+        return redirect()->route('login')->with('success', 'Account created successfully! Please log in.');
     }
 
     public function logout(Request $request)
